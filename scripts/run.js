@@ -7,6 +7,7 @@
 //   node scripts/run.js --team 1 --id "Loc 664" --num 31
 //   node scripts/run.js --team 2 --level main        # only the main combination
 //   node scripts/run.js --id "Web 637" --again       # retest a bug that is already done
+//   node scripts/run.js --team 1 --locale zh-hans     # only one locale (no levels)
 //   node scripts/run.js --team 1 -- --headed         # extra options for Playwright
 //
 // Levels: main, 1, 2, all (default all = main, then 1, then 2).
@@ -24,7 +25,7 @@ import { FRAMEWORK_DIR } from '../src/paths.js';
 const options = parseArgs(process.argv.slice(2), {
   lists: ['team', 'id', 'num'],
   flags: ['list', 'again'],
-  values: ['level'],
+  values: ['level', 'locale'],
 });
 const level = options.level ?? 'all';
 if (!['main', '1', '2', 'all'].includes(level)) {
@@ -104,14 +105,15 @@ if (!files.length) {
   process.exit(0);
 }
 
-const levels = level === 'all' ? ['main', '1', '2'] : [level];
+// --locale: one pass with only that locale, the level does not matter.
+const levels = options.locale ? ['locale'] : level === 'all' ? ['main', '1', '2'] : [level];
 let exitCode = 0;
 for (const current of levels) {
-  console.log(`\n=== Level ${current}: ${files.length} spec file(s) ===`);
+  console.log(`\n=== ${options.locale ? `Locale ${options.locale}` : `Level ${current}`}: ${files.length} spec file(s) ===`);
   const result = spawnSync('npx', ['playwright', 'test', ...files, ...options.rest], {
     cwd: FRAMEWORK_DIR,
     stdio: 'inherit',
-    env: { ...process.env, RETEST_LEVEL: current, RETEST_AGAIN: options.again ? '1' : '' },
+    env: { ...process.env, RETEST_LEVEL: current, RETEST_LOCALE: options.locale ?? '', RETEST_AGAIN: options.again ? '1' : '' },
   });
   // A failed test is normal here (REPRODUCED or BLOCKED), so go on with the next level.
   if (result.status !== 0) exitCode = result.status ?? 1;

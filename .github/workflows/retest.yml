@@ -16,6 +16,10 @@ on:
         type: choice
         options: [all, main, '1', '2']
         default: all
+      locale:
+        description: 'Only one locale, optional (e.g. zh-hans). The level is ignored then'
+        required: false
+        default: ''
 
 jobs:
   retest:
@@ -56,9 +60,11 @@ jobs:
           TEAM: ${{ inputs.team }}
           IDS: ${{ inputs.id }}
           LEVEL: ${{ inputs.level }}
+          LOCALE: ${{ inputs.locale }}
         run: |
           args=(--team "$TEAM" --level "$LEVEL")
           if [ -n "$IDS" ]; then args+=(--id "$IDS"); fi
+          if [ -n "$LOCALE" ]; then args+=(--locale "$LOCALE"); fi
           node scripts/run.js "${args[@]}"
 
       - name: Build results.csv

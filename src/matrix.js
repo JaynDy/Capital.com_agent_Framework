@@ -106,3 +106,17 @@ export function buildMatrix(bug, main, level, sites = loadSites()) {
 
   throw new Error(`Unknown level "${level}". Use main, 1 or 2.`);
 }
+
+// Only one locale (RETEST_LOCALE, e.g. "zh-hans"), whatever the level.
+// The combination is main if it is one of the spec's main languages.
+export function localeMatrix(main, locale, sites = loadSites()) {
+  const mainLangs = mainLanguages(main);
+  for (const [license, entry] of Object.entries(sites.licenses ?? {})) {
+    for (const [language, info] of Object.entries(entry.languages ?? {})) {
+      if (info.locale !== locale) continue;
+      const isMain = license === main.license && mainLangs.includes(language);
+      return [combo(license, language, isMain ? 'main' : 'locale', sites, isMain)];
+    }
+  }
+  throw new ConfigError(`Locale "${locale}" is not in config/sites.json.`);
+}

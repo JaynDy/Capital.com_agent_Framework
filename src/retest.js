@@ -14,19 +14,21 @@
 // Environment variables:
 //   RETEST_LEVEL = main | 1 | 2   (default: main)
 //   RETEST_AGAIN = 1              (also run bugs that are already in results/results.csv)
+//   RETEST_LOCALE = zh-hans       (only this locale, instead of the level's combinations)
 
 import fs from 'node:fs';
 import { test } from '@playwright/test';
 import { findBug } from './bugs.js';
-import { buildMatrix, ConfigError, mainLanguages } from './matrix.js';
+import { buildMatrix, ConfigError, localeMatrix, mainLanguages } from './matrix.js';
 import { RESULT, appendCoverage, environmentText, isBugDone, screenshotPath } from './results.js';
-import { SiteNotReadyError } from './site.js';
+import { SiteNotReadyError, popupNotes } from './site.js';
 
 class NotAvailableError extends Error {}
 class CheckFailedError extends Error {}
 
 const LEVEL = process.env.RETEST_LEVEL || 'main';
 const AGAIN = process.env.RETEST_AGAIN === '1';
+const LOCALE = process.env.RETEST_LOCALE || '';
 
 // Errors of the framework itself: no result is written, the test just fails.
 function isFrameworkError(error) {
@@ -79,7 +81,7 @@ export function defineRetest(meta, run) {
 
     let combos;
     try {
-      combos = buildMatrix(bug, meta.main, LEVEL);
+      combos = LOCALE ? localeMatrix(meta.main, LOCALE) : buildMatrix(bug, meta.main, LEVEL);
     } catch (error) {
       if (!(error instanceof ConfigError)) throw error;
       test(`${meta.id} №${meta.num} | config`, () => {
@@ -172,6 +174,8 @@ async function runCombination({ meta, bug, combo, run, page, browser, testInfo }
   } catch {
     state.notes.push('screenshot failed');
   }
+
+  state.notes.push(...popupNotes(page));
 
   let finalUrl = state.finalUrl;
   try {

@@ -22,6 +22,10 @@ export const LOCATORS = {
   // Pop-up "Hey, looks like you're in <country>": the "Stay here" button
   // (stay on the opened locale; "Go to local site" would change it).
   locationStay: (page) => page.locator('[data-type="wrong_location_cancel"]'),
+  // Pop-up "Important Notice" (Singapore / MAS disclaimer), seen on zh-hans from
+  // GitHub Actions: the "I Confirm" button. Its overlay covers the whole page.
+  // Found by text, because the class names (N6xvNW_...) change with each build.
+  importantNotice: (page) => page.getByRole('button', { name: 'I Confirm', exact: true }),
   // Header menu section that has a link to hrefPath (path without locale, e.g. "/help").
   menuSection: (page, hrefPath) =>
     page
@@ -69,13 +73,32 @@ export async function openLocaleHome(page, locale) {
   return response;
 }
 
-// The cookie banner and the location pop-up can cover the page at any time.
-// Playwright closes them before each action ("Reject all" / "Stay here").
+// The cookie banner and the pop-ups can cover the page at any time.
+// Playwright closes them before each action ("Reject all" / "Stay here" / "I Confirm").
 // This is not a change of the steps.
 const handled = new WeakSet();
+const closedNotice = new WeakSet();
+
+async function confirmNotice(page) {
+  const button = LOCATORS.importantNotice(page);
+  if (!(await button.isVisible().catch(() => false))) return;
+  await button.click({ timeout: 5_000 }).catch(() => {});
+  closedNotice.add(page);
+}
+
+// Notes for Comments about pop-ups that were closed on this page.
+export function popupNotes(page) {
+  return closedNotice.has(page) ? ['closed the "Important Notice" pop-up (I Confirm) before the steps'] : [];
+}
+
 export async function handlePopups(page) {
   if (handled.has(page)) return;
   handled.add(page);
+  await page.addLocatorHandler(
+    LOCATORS.importantNotice(page),
+    () => confirmNotice(page),
+    { noWaitAfter: true },
+  );
   await page.addLocatorHandler(
     LOCATORS.locationStay(page),
     (button) => button.click({ timeout: 5_000 }).catch(() => {}),
@@ -88,6 +111,7 @@ export async function handlePopups(page) {
     async (button) => {
       for (let attempt = 0; attempt < 3; attempt++) {
         if (page.isClosed()) return; // the test is over
+        await confirmNotice(page); // its overlay covers the cookie banner too
         const stay = LOCATORS.locationStay(page);
         if (await stay.isVisible().catch(() => false)) await stay.click({ timeout: 5_000 }).catch(() => {});
         try {
@@ -103,8 +127,9 @@ export async function handlePopups(page) {
   );
 }
 
-// Close the cookie banner (and the location pop-up, which covers it) if shown.
+// Close the cookie banner (and the pop-ups, which cover it) if shown.
 export async function dismissCookies(page) {
+  await confirmNotice(page);
   let closed = false;
   for (const name of ['locationStay', 'cookieReject']) {
     const button = LOCATORS[name](page);
