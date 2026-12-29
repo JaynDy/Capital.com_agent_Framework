@@ -168,7 +168,7 @@ async function runCombination({ meta, bug, combo, run, page, browser, testInfo }
   // Full-page screenshot at the end of every combination (pass or fail).
   const shot = screenshotPath(meta.id, meta.num, combo.license, combo.language);
   try {
-    await state.page.screenshot({ path: shot, fullPage: true });
+    await state.page.screenshot({ path: shot, fullPage: true, type: 'jpeg', quality: 60 });
   } catch {
     state.notes.push('screenshot failed');
   }
@@ -200,7 +200,7 @@ async function runCombination({ meta, bug, combo, run, page, browser, testInfo }
   });
 
   // Screenshot and notes in the HTML / Allure report.
-  if (fs.existsSync(shot)) await testInfo.attach('screenshot', { path: shot, contentType: 'image/png' });
+  if (fs.existsSync(shot)) await testInfo.attach('screenshot', { path: shot, contentType: 'image/jpeg' });
   await testInfo.attach('retest result', {
     body: [`Result: ${result}`, `Locale: ${combo.locale}`, `Final URL: ${finalUrl ?? ''}`, `HTTP status: ${state.httpStatus ?? ''}`, `Note: ${state.notes.join('; ')}`].join('\n'),
     contentType: 'text/plain',

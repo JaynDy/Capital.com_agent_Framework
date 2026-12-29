@@ -65,27 +65,6 @@ jobs:
         if: always()
         run: node scripts/report.js
 
-      - name: Results in the run summary
-        if: always()
-        run: |
-          {
-            echo '## Retest results'
-            echo
-            if [ -f results/results.csv ]; then
-              node -e "
-                const { parse } = require('csv-parse/sync');
-                const rows = parse(require('fs').readFileSync('results/results.csv', 'utf8'), { columns: true });
-                const cols = Object.keys(rows[0] ?? {});
-                const cell = (v) => String(v ?? '').replace(/\|/g, '\\\\|').replace(/\r?\n/g, '<br>');
-                console.log('| ' + cols.join(' | ') + ' |');
-                console.log('|' + cols.map(() => '---').join('|') + '|');
-                for (const r of rows) console.log('| ' + cols.map((c) => cell(r[c])).join(' | ') + ' |');
-              "
-            else
-              echo 'No results.csv.'
-            fi
-          } >> "$GITHUB_STEP_SUMMARY"
-
       - name: Generate Allure report (single file)
         if: always()
         run: npx allure generate allure-results --single-file --clean -o allure-report
@@ -104,7 +83,6 @@ jobs:
         with:
           name: retest-results
           path: |
-            results/coverage.csv
             results/results.csv
-            results/screenshots/
+            results/coverage.csv
           retention-days: 14

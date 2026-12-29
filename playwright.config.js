@@ -26,7 +26,8 @@ export default defineConfig({
   ],
   use: {
     baseURL: 'https://capital.com',
-    trace: 'retain-on-failure',
+    // Traces make the Allure report hundreds of MB, so they are kept only locally.
+    trace: process.env.CI ? 'off' : 'retain-on-failure',
     screenshot: 'off', // the harness takes its own full-page screenshot
     actionTimeout: 15_000,
     navigationTimeout: 45_000,

@@ -49,10 +49,10 @@ export function today() {
   return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
 }
 
-// results/screenshots/<ID>_<№>_<license>_<lang>.png (spaces -> "_")
+// results/screenshots/<ID>_<№>_<license>_<lang>.jpg (JPEG keeps the Allure report small) (spaces -> "_")
 export function screenshotPath(id, num, license, language) {
   const name = `${id}_${num}_${license}_${language}`.replace(/\s+/g, '_').replace(/[^\w.-]/g, '');
-  return path.join(SCREENSHOTS_DIR, `${name}.png`);
+  return path.join(SCREENSHOTS_DIR, `${name}.jpg`);
 }
 
 // Add one combination to coverage.csv. Small appends are safe with 2 workers.
