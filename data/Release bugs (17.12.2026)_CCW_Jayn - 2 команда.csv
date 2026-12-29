@@ -1,0 +1,945 @@
+,,,,,,Countries and licenses,,,,,,,,,,,,
+№,ID,Status
+(Retest/New),Severity,Environment,Functional / 
+non functional,Title,Steps,Expected Result,Actual Result,Link,License,"Role (unregistered, authorized, All)","""Telegram @nick
+reproduce""",Not available,Telegram @nick
+didn't reproduce,Bug didn't reproduce (environment),Date,Comments 
+64,Web 316,Retest,Major,"Win 11 Chrome 149
+Ubuntu 24 Chrome 148
+MacOS Ventura 13, Safari 18
+Win 10 Chrome 150
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 150
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 149
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 10 Chrome 154
+Win 11 Chrome 154
+Win 10 Chrome 155
+Win 11 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The [HSBC] link is redirected to the error 404 page on the ""New Zealand dollar forecast: NZD rallies but will Kiwi’s resurgence last?"" page when any license and EN language are selected.","1.Navigate to capital.com 
+2.Select  any license (e.g.CMA)
+3.Select EN language.
+4.Hover over the [Markets] menu section
+5.Click the [Forex] menu item
+6.Type the ""nzd/usd"" text into the search input field in the ""Our forex and forex forward markets"" block
+7.Select the [NZD/USD] trading instrument from the  search results. 
+8.Scroll down to the ""Latest currencies articles""  block
+9.Click the [New Zealand dollar forecast: NZD rallies but will Kiwi’s resurgence last?] article
+10.Scroll down to the ""New Zealand dollar forecast for 2022 and beyond: Expert commentary"" block
+11.Click the [HSBC] link",The corresponding external analytical article on the HSBC website is opened.,The 404 error page is displayed
+OR
+The browser suggests downloading documenta.txt at https://www.hsbc.com.hk/wealth/insights/fx-insights/fx-viewpoint/2022-10-10.core/?cid=EML_HK_EN_S21964_2 ,Link,FCA
+SCB
+CMA
+ASIC
+CySEC,All,,,,,,
+65,Web 320,Retest,Major,"Win 10 Chrome 149
+Win 11 Chrome 149
+Ubuntu 24 Chrome 148
+MacOS Ventura 13, Safari 18
+Win 10 Chrome 150
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 150
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 149
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 10 Chrome 154
+Win 11 Chrome 154
+Win 10 Chrome 155
+Win 11 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The ""Trade CFDs"" page is opened instead of the Sign Up form after clicking the [Explore markets] button in the ""One system, every screen"" block on the ""Trade CFDs"" page when FCA licence and EN language are selected","1. Navigate to capital.com
+2. Select FCA license
+3. Select EN language
+4. Hover over the [Trading] menu section
+5. Click the [Trade CFDs] menu item in the [Trading] menu title
+6. Scroll down to the ""One system, every screen'' block
+7. Click on the [Explore markets] button in the ""Web platform"" tile
+8. Pay attention to the opened page",The Sign Up form is opened.,"The ""Trade CFDs"" page is opened ",Link,FCA,All,,,,,,
+66,loc 321,Retest,Major,"Win 10 Chrome 149
+Win 11 Chrome 149
+Ubuntu 24 Chrome 148
+MacOS Ventura 13, Safari 18
+Win 10 Chrome 150
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 150
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 149
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 10 Chrome 154
+Win 11 Chrome 154
+Win 10 Chrome 155
+Win 11 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The ""ثلاث خطوات للبدء"" (Ready to join a leading broker?) block with button [1. أنشئ حسابك (وفقًا لمعايير الأهلية)] (1. Create your account) is missed from the ""تواصل معنا"" (Contact us) page when SCB licences and AR language are selected","1. Navigate to capital.com
+2. Select SCB language
+3. Select AR language
+4. Hover over the ""من نحن"" (About) menu section
+5. Click the [تواصل معنا] (Contact us) menu item
+6. Scroll down to the end of the page
+7. Pay attention to the ""ثلاث خطوات للبدء"" (Ready to join a leading broker?) block","The ""Ready to join a leading broker?"" block is displayed","The ""Ready to join a leading broker?"" block is missing",Link,SCB,All,,,,,,
+67,Web 325,Retest,Major,"MacOS Ventura 13, Safari 18
+Win 11 Chrome 149
+Win 11 chrome 150
+Win 10 Chrome 150
+Linux Rosa R12, Chrome 157
+Ubuntu 24 Chrome 148
+Win 11 Chrome 150
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 149
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 10 Chrome 154
+Win 11 Chrome 154
+Win 11 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The [Load more] button is redirected to Login form in the ""Finance news"" page when SCB license and EN language are selected","1. Navigate to capital.com
+2. Select SCB license
+3. Select the EN language
+4. Hover over [Markets] menu section
+5. Click the [Finance news] menu item in the [Market info] menu title
+6. Scroll down to the ""News roundup"" block
+7. Click on the [Load more] button","The [Load more] button is redirected to another news or ""Market analysis"" page",The [Load more] button is redirected to Login form,Link,SCB,"unregistered, unauthorised",,,,,,
+68,Web 337,Retest,Major,"MacOS 15.7.7 Safari 26.3
+Win 10 Chrome 150
+Linux Rosa R12, Chrome 157
+MacOS Ventura 13, Safari 18
+Linux Ubuntu 24 Chrome 148
+Win 11 Chrome 150
+MacOS Tahoe Safari 26.5
+Win 11 Chrome 149
+Win 10 Chrome 149
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 10 Chrome 154
+Win 11 Chrome 154
+Win 10 Chrome 155
+Win 11 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The [See all locations] and [Learn more] links are led to the 404 ""not found"" page on the ""Contact Us"" page  when ASIC license and EN language are selected","1. Navigate to capital.com.
+2. Select ASIC license.
+3. Select EN language.
+4. Hover over the [About] menu section.
+5. Click on the [Contact us] menu item 
+6. Scroll to the ""More about us"" block 
+7. Click the [See all locations] link
+8. Return to the previous page
+9. Click the [Learn more] link
+10. Pay attention to the 404 ""not found"" page",User is navigated to the relevant page with content,404 page is displayed ,Link,ASIC,All,,,,,,
+69,Web 338,Retest,Major,"MacOS Ventura 13, Safari 18
+Win 10 Chrome 150
+Linux Rosa R12, Chrome 157
+Linux Ubuntu 24 Chrome 148
+Win 11 Chrome 150
+MacOS Tahoe Safari 26.5
+Win 11 Chrome 149
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 10 Chrome 154
+Win 11 Chrome 154
+Win 10 Chrome 155
+Win 11 Chrome 156
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+MacOS Tahoe Safari 27
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The [technical analysis] link is led to ""Trading psychology"" page instead of ""Technical analysis"" page when CySEC license and any language are selected","1. Navigate to capital.com.
+2. Select CySEC license
+3. Select any language (e.g. EN)
+4. Hover over the [Trading] menu section.
+5. Click the [All resources] menu item 
+6. Scroll to the ""Looking to sharpen your trading strategies?"" tile
+7. Click the [technical analysis] link
+8. Pay attention to the URL page","The [technical analysis] link is led to ""Technical analysis"" page","The [technical analysis] link is led to ""Trading psychology"" page",Link,CySEC,All,,,,,,
+70,Web 339,Retest,Major,"Win 11 Chrome 149
+Win 10 Chrome 150
+Linux Rosa R12, Chrome 157
+MacOS Ventura 13, Safari 18
+Linux Ubuntu 24 Chrome 148
+Win 11 Chrome 150
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 149
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 10 Chrome 154
+Win 11 Chrome 154
+Win 11 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The content is not displayed in the ""Speed of execution is necessary. Judgement should not be rushed."" block on the ""Company"" page when any license and language are selected","1. Navigate to capital.com.
+2. Select any license (e.g. ASIC)
+3. Select any language (e.g. EN)
+4. Hover over the [About] menu section.
+5. Click on the [Company] menu item in the [Who we are]menu title
+6. Scroll down to the ""Speed of execution is necessary. Judgement should not be rushed.""block
+7. Pay attention to the content of the block",The content is displayed,The content is not displayed,Link,"ASIC,
+FCA,
+SCB,
+CMA,
+CYSEC",All,,,,,,
+71,Loc 364,Retest,Major,"Win 10 Chrome 150
+Linux Rosa R12, Chrome 157
+MacOS Ventura 13, Safari 18
+MacOS Tahoe Safari 26.5
+Win 11 Chrome 149
+Win 10 Chrome 149
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 10 Chrome 154
+Win 11 Chrome 154
+Win 10 Chrome 155
+Win 11 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+Linux Ubuntu 24 Chrome 148
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The [Mehr erfahren ->] (Learn more ->) link is redirected to the English ""Updates"" page in the ""Updates"" tile of the ""Support-Center"" (Support centre) block on the ""Hilfe-Center"" (Help centre) page when the SCB license and any language (except EN) are selected","1. Navigate to Capital.com
+2. Select SCB licence
+3. Select any language, except EN (eg. DE)
+4. Hover over the [Über uns] (About) menu section
+5. Click on the [Hilfe-Center] (Help centre) menu item
+6. Scroll down to the ""Updates"" tile in the ""Support-Center"" (Support centre) block
+7. Click the [Mehr erfahren ->] (Learn more ->) link","The ""Updates"" page is opened in the selected language","The ""Updates"" page is opened in the English language",Link,SCB,All,,,,,,
+72,Web 370,Retest,Major,"MacOS Tahoe Safari 26.5
+MacOS Ventura 13, Safari 18
+Win 11 Chrome 149
+Win 10 Chrome 149
+Win 10 Chrome 151
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 11 Chrome 154
+Win 10 Chrome 155
+Win 11 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+Linux Ubuntu 24 Chrome 148
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The [Trada futures sull’oro] (Trade spot gold) button is rendered as plain text and is not clickable on the ""Cos'è il trading sull'oro""(What is gold trading?) page when CySEC license and any language (except HU, RO, EN), or FCA, CMA, SCB licenses  and any language (except ES, VI, MN) are selected.","1. Navigate to capital.com. 
+2. Select CySEC, SCB, CMA , FCA license (e.g. CySEC) . 
+3. Select any language except EN (for CySEC only), HU, RO, ES, VI, MN (e.g. IT)
+4. Hover over the [Trading](Trading) menu section.
+5. Click on the [Impara](All resources) menu item.
+6. Scroll down to the ""Trading per principianti""(Trading basics) block.
+7. Click on the [Guide ai Mercati](Market guides) link  in the ""Guide ai Mercati""(Market guides) tile.
+8. Scroll down to the ""Inizia con il trading""(Market trading guides) block.
+9. Click on the [Guida al trading dell'oro](Gold CFD trading guide) link in the ""Cos'è il trading sull'oro?""(What is gold CFD trading?) tile. 
+10. Scroll down to the ""Strategia di position trading""(Position trading strategy) block.
+11. Pay attention to the [Trada futures sull’oro](Trade gold futures) button.
+12. Click on the [Trada futures sull’oro](Trade gold futures) button.",The [Trada futures sull’oro](Trade spot gold) button is rendered as a clickable button
+,The [Trada futures sull’oro](Trade spot gold) button is rendered as plain text and is not clickable,Link,"CySEC, SCB, CMA, FCA",All,,,,,,
+73,Web 378,Retest,Major,"MacOS Tahoe Safari 26.5
+MacOS Monterey Safari 17.6
+MacOS Ventura 13, Safari 18
+Win 11 Chrome 149
+Win 10 Chrome 149
+Win 10 Chrome 151
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 11 Chrome 154
+Win 10 Chrome 155
+Win 11 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+Linux Ubuntu 24 Chrome 148
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The [Compare all ways to trade] link is redirected to the same ""Trade CFDs"" page on the ""Trade CFDs"" page in the ""Support, integration and market context"" block when any license and any language are selected.","1. Navigate to capital.com. 
+2. Select any license (e.g CySEC). 
+3. Select any language (e.g EN). 
+4. Hover over the [Trade & invest] menu section.
+5. Click on the [Trade CFDs] menu item.
+6. Scroll down to the ""Support, integration and market context"" block.
+7. Click on the [Compare all ways to trade] link  in the ""CFD trading on web and mobile"" tile.
+8. Pay attention to the opened page.
+",
+The [Compare all ways to trade] link is redirected to the corresponding page
+,"The [Compare all ways to trade] link is redirected on the ""Trade CFDs"" page (current page)",Link,All,All,,,,,,
+74,Loc 379,Retest,Major,"MacOS Tahoe Safari 26.5
+Win 11 Chrome 149
+Win 10 Chrome 149
+Win 10 Chrome 151
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 11 Chrome 154
+Win 10 Chrome 155
+Win 11 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+Linux Ubuntu 24 Chrome 148
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The [Ghiduri privind strategia de tranzacționare] (Trading strategies guides) link is redirected to the ""Ghiduri ale piețelor"" (Market guides) page on the ""Învățați"" (All resources) page when the CySEC license and RO language are selected.","1. Navigate to capital.com. 
+2. Select CySEC license.
+3. Select RO  language.
+4. Hover over the [Tranzacționare](Trading) menu section.
+5. Click on the [Învățați](Learn) menu item.
+6. Scroll down to the ""Traderi experimentați""(Experienced traders) block.
+7. Click on the [Ghiduri privind strategia de tranzacționare](Trading strategies guides) link  in the ""Ghiduri de tranzacționare""(Trading strategies) tile.
+8. Pay attention to the opened page.
+","The [Ghiduri privind strategia de tranzacționare] (Trading strategies guides) link is redirected to the ""CFD Trading Strategies"" page","
+The [Ghiduri privind strategia de tranzacționare] (Trading strategies guides) link is redirected to the ""Ghiduri ale piețelor"" (Market guides) page",Link,CySEC,All,,,,,,
+75,Web 380,Retest,Major,"MacOS Tahoe Safari 26.5
+Win 11 Chrome 149
+Win 10 Chrome 149
+Win 10 Chrome 151
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 11 Chrome 154
+Win 10 Chrome 154
+Win 10 Chrome 155
+Win 11 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+Linux Ubuntu 24 Chrome 148
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The [For trading beginners] link  is not clickable on the ""Sitemap"" page  when any license and any language (except RO, MN, VI) are selected.
+","1. Navigate to capital.com. 
+2. Select any license (e.g CySEC).
+3. Select any  language except RO, MN, VI (e.g EN).
+4. Scroll down to the footer.
+5. Click on the [Sitemap] link.
+6. Scroll down to the [Learn] block.
+7. Click on the [For trading beginners] link in the ""All resources"" tile.
+8. Pay attention to the link [For trading beginners] not being clickable.",
+The [For trading beginners] link is clickable and redirects to the corresponding page,The [For trading beginners] link is not clickable ,Link,"CMA, FCA, SCB, CySEC",All,,,,,,
+76,Web 384,Retest,Major,"MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 149
+Win 10 Chrome 149
+Win 10 Chrome 151
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 11 Chrome 154
+Win 10 Chrome 154
+Win 10 Chrome 155
+Win 11 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+Linux Ubuntu 24 Chrome 148
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The ""Web Platform"" page is opened  on the ""Leverage"" page when the [Create a live account] link is clicked with the CMA, FCA, or SCB license and EN language selected","1. Navigate to capital.com. 
+2. Select CMA, FCA, SCB license (e.g CMA). 
+3. Select EN  language.
+4. Hover over the [Trading] menu section.
+5. Click on the [All resources] menu item.
+6. Scroll down to the ""Trading for beginners"" block.
+7. Click on the [Go to glossary] link in the ""Glossary"" tile.
+8. Click on the [L] link in the alphabetical navigation.
+9. Scroll down to the ""Leverage"" block.
+10. Click on the [Learn more] link.
+11. Scroll down to the ""Markets to trade with leverage"" block.
+12. Click on the [Create a live account] link.
+13. Pay attention to the opened page.
+",
+The Sign Up form is opened,"The ""Web Platform"" page is opened",Link,"CMA, FCA, SCB",All,,,,,,
+77,Loc 386,Retest,Major,"MacOS Tahoe Safari 26.5
+Win 11 Chrome 149
+Win 10 Chrome 149
+Win 10 Chrome 151
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 11 Chrome 154
+Win 10 Chrome 155
+Win 11 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+Linux Ubuntu 24 Chrome 148
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",Non functional,"The market unavailability text (""Market is not available at the moment"" in EN) is not displayed on the [تداول Toyota Motor Corporation - 7203 عقد الفروقات](Trade Toyota Motor Corporation - 7203 CFD) trading instrument page when CMA license and AR language are selected
+","1. Navigate to capital.com. 
+2. Select CMA license 
+3. Select AR language. 
+4. Hover over the [الرئيسية] (Markets) menu section.
+5. Click on the [الأسواق](Markets overview) menu item.
+6. Scroll down to the  ""كافة الأسواق المتاحة""(All available markets) block.
+7. Click the Search field and enter ""toyota "".
+8. Click on the [7203 Toyota Motor Corporation] search result.
+9. Pay attention to the ""Trading Hours"" block in instrument widget.",
+The market unavailability text is displayed,The market unavailability text is not displayed,Link,CMA,All,,,,,,
+78,Loc 387,Retest,Major,"MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 11 Chrome 154
+Win 10 Chrome 155
+Win 11 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+Linux Ubuntu 24 Chrome 148
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The [Încercați versiunea demo] (Try demo) link is redirected to the ""Toate platformele ""(All platforms) page on the ""Ghiduri ale piețelor"" (Market guides) page in the ""Căutați mai mult?""(Looking for more?) block when the CySEC license and RO language are selected
+","1. Navigate to capital.com. 
+2. Select CySEC license.
+3. Select RO  language.
+4. Hover over the [Tranzacționare] (Trading) menu section.
+5. Click on the [Învățați] (Learn) menu item.
+6. Scroll down to the ""Tranzacționarea pentru începători"" (Trading for beginners) block.
+7. Click on the [Ghiduri ale piețelor] (Market guides) link  in the ""Ghiduri ale piețelor"" (Market guides) tile.
+8. Scroll down to the ""Căutați mai mult?"" (Looking for more?) block.
+9. Click on the [Încercați versiunea demo] (Try demo) link  in the ""Cont demo"" (Demo account) tile.
+10. Pay attention to the opened page.
+"," 
+The [Încercați versiunea demo] (Try demo) link is redirected to the ""Cont demo""(Demo account) page ","The [Încercați versiunea demo] (Try demo) link is redirected to the ""Toate platformele ""(All platforms) page
+OR
+The [Încercați versiunea demo] (Try demo) link is redirected to the ""Aplicație mobilă"" (Mobile app) page",Link,CySEC,All,,,,,,
+79,Web 390,Retest,Major,"Win 11 Chrome 149
+Win 10 Chrome 149
+Win 10 Chrome 151
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 11 Chrome 154
+Win 10 Chrome 154
+Linux Ubuntu 24 Chrome 148
+Win 11 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The ""YouTube"" social media icon redirects to the ""404 Not Found"" page in footer on the main page when ASIC license and EN language are selected","1. Navigate to capital.com.
+2. Select ASIC license.
+3. Select EN language.
+4. Scroll down to the footer.
+5. Click on the ""YouTube"" social media icon.
+6. Pay attention to the opened page.","The ""Capital.com"" page  on YouTube is opened","The ""404 Not Found"" page is opened",Link,ASIC,All,,,,,,
+80,Web 397,Retest,Major,"Win 11 Chrome 149
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 153
+Win 11 Chrome 154
+Win 10 Chrome 154
+Linux Ubuntu 24 Chrome 148
+Win 11 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The ""Yahoo Finance UK"" text on the ""Rolls-Royce share price forecast: third- party price target"" page is displayed as just text instead of a link when FCA license and EN language are selected","1. Navigate to capital.com.
+2. Select FCA license.
+3. Select EN language.
+4. Click the search field.
+5. Enter name of the article ""Rolls-Royce share price forecast: third- party price target"" and click.
+6. Scroll down to the ""Rolls-Royce share price prediction"" block.
+7. Pay attention to the text ""Yahoo Finance UK"".","The ""Yahoo Finance UK"" text is displayed as a link","The ""Yahoo Finance UK"" text is displayed as just text instead of a link",Link,FCA,All,,,,,,
+81,Loc 398,Retest,Major,"MacOS Tahoe Safari 26.5
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 153
+Win 11 Chrome 154
+Win 10 Chrome 154
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+Linux Ubuntu 24 Chrome 148
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The [انتقل إلى منصات التداول](Go to trading platforms) button  is not clickable in the ""لماذا يفضل المتداولون منصة Capital.com""(Why traders choose Capital.com) block on the ""برنامج التسويق بالعمولة""(Affiliate Programme) page when CMA license and AR language are selected
+
+
+","1. Navigate to capital.com. 
+2. Select CMA license.
+3. Select AR language.
+4. Hover over the [من نحن](About) menu section.
+5. Click on the [برامج الشراكة](Partnerships) menu item.
+6. Scroll down to the ""برنامج التسويق بالعمولة""(Affiliates programme) block.
+7. Click on the [تعلم المزيد](Learn more) button.
+8. Scroll down to the ""لماذا يفضل المتداولون منصة Capital.com""(Why traders choose Capital.com) block.
+9. Click on the [انتقل إلى منصات التداول](Go to trading platforms) button in the ""تريدنج فيو وميتاتريدر 4""(TradingView and MT4) tile.
+10. Pay attention to the link not being clickable.
+",
+The [انتقل إلى منصات التداول](Go to trading platforms) button  is clickable and redirects to the corresponding page,The [انتقل إلى منصات التداول](Go to trading platforms) button  is not clickable,Link,CMA,All,,,,,,
+82,Loc 399,Retest,Major,"MacOS Tahoe Safari 26.5
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 153
+Win 11 Chrome 154
+Win 10 Chrome 154
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+Linux Ubuntu 24 Chrome 148
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The [المبادئ التوجيهية للتسويق بالعمولة] (Affiliate Guidelines) link redirects to the ""Terms & Policies"" page under SCB license in EN language  on the ""قم بالتسجيل"" (Sign up) page when CMA or SCB license and any language except EN are selected
+
+","1. Navigate to capital.com. 
+2. Select CMA or SCB license(e.g CMA).
+3. Select any language except EN(e.g AR).
+4. Hover over the [من نحن](About) menu section.
+5. Click on the [برامج الشراكة](Partnerships) menu item.
+6. Scroll down to the ""برنامج التسويق بالعمولة""(Affiliates programme) block.
+7. Click on the [تعلم المزيد](Learn more) button.
+8. Click on the [كُن شريكًا](Become a partner) button in the ""برنامج التسويق بالعمولة""(Affiliate partnership programme) banner.
+9. Scroll down to the checkbox.
+10. Click on the [المبادئ التوجيهية للتسويق بالعمولة](Affiliate Guidelines) link.
+11. Pay attention to the opened page.","
+The [المبادئ التوجيهية للتسويق بالعمولة] (Affiliate Guidelines) link redirects to the ""Terms & Policies"" page under the selected license and language","The [المبادئ التوجيهية للتسويق بالعمولة] (Affiliate Guidelines) link redirects to the ""Terms & Policies"" page under SCB license in EN language",Link,"CMA, SCB",All,,,,,,
+83,Web 402,Retest,Major,"MacOS Tahoe Safari 26.5
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 153
+Win 11 Chrome 154
+Linux Ubuntu 24 Chrome 148
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159",functional,"The [Affiliate Guidelines] link is missed on the [Sign Up] page when CMA, SCB,FCA licenses and EN language are selected
+
+","1. Navigate to capital.com. 
+2. Select  CMA, SCB,FCA license(e.g CMA).
+3. Select EN language.
+4. Hover over the [About] menu section.
+5. Click on the [Partnerships] menu item.
+6. Scroll down to the ""Affiliates programme"" block.
+7. Click on the [Learn more] button.
+8. Click on the [Become a partner] button in the [Affiliate partnership programme] banner.
+9. Scroll down to the checkbox.
+10. Pay attention to the number of links (2).
+11. Click on the [Regional settings] button.
+12. Select AR language.
+13. Pay attention to the number of links (3) and the presence of the [Affiliate Guidelines] link.",
+The [Affiliate Guidelines] link is displayed,The [Affiliate Guidelines] link is missed ,Link,"CMA, SCB,FCA ",All,,,,,,
+84,Web 406,Retest,Major,"Win 11 Chrome 149
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 153
+Win 11 Chrome 154
+Win 10 Chrome 154
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+Linux Ubuntu 24 Chrome 148
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The ""Facebook"", ""Twitter"", ""YouTube"", ""Linkedln"", ""Instagram"" social media icons open the current page instead of corresponding page on the ""What is the minimum withdrawal amount?"" when CMA, SCB license and any languages are selected ","1. Navigate to capital.com.
+2. Select CMA, SCB licenses (e.g. CMA).
+3. Select any languages (e.g. EN).
+4. Click on the [Pricing] menu section.
+5. Scroll down to the ""Deposits and withdrawals"" table.
+6. Click on the [here] link.
+7. Scroll down to the footer.
+8. Click any of the icons.
+9. Pay attention to the opened page.","The ""Facebook"", ""Twitter"", ""YouTube"", ""Linkedln"", ""Instagram"" social media icons open the corresponding page","The ""Facebook"", ""Twitter"", ""YouTube"", ""Linkedln"", ""Instagram"" social media icons open the current page",Link,"CMA, SCB",All,,,,,,
+85,Web 407,Retest,Major,"Win 11 Chrome 149
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 153
+Win 11 Chrome 154
+Win 10 Chrome 154
+Linux Ubuntu 24 Chrome 148
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+Win 11 Chrome 157
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The ""Ways to trade"" text is displayed as plain text  instead of a link on the ""Sitemap"" page  when FCA or SCB licenses and any languages are selected","1. Navigate to capital.com. 
+2. Select FCA or SCB licenses (e.g. FCA).
+3. Select any  languages (e.g. EN).
+4. Scroll down to the footer.
+5. Click on the [Sitemap] link.
+6. Scroll down to the [Trading] block.
+7. Pay attention to the ""Ways to trade"" text ","The ""Ways to trade"" text is displayed as a link","The ""Ways to trade"" text is displayed as plain text  instead of a link",Link,"FCA,
+SCB",All,,,,,,
+86,Loc 411,Retest,Major,"MacOS Tahoe Safari 26.5
+Win 10 Chrome 152
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 153
+Win 11 Chrome 154
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 154
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+Win 11 Chrome 157
+Linux Ubuntu 24 Chrome 148
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"All links within the article on the ""MACD"" page are redirected to the corresponding pages in EN language when SCB license and ZH (Traditional Chinese) or ES language are selected
+
+
+","1. Navigate to capital.com. 
+2. Select SCB license.
+3. Select  ZH (Traditional Chinese) or ES language (e.g. ZH (Traditional Chinese)).
+4. Hover over the [交易](Trading) menu section.
+5. Click on the [技術分析](Technical analysis) menu item.
+6. Scroll down to the ""指標和震盪指標指南""(Indicators and oscillators guides) block.
+7. Click on the [MACD 指南](MACD guide)link in the ""MACD)""(MACD) tile.
+8. Scroll down to the ""什麼是 MACD"" or the ""如何使用 MACD 指標"" blocks.
+9. Click on any link (e.g the [交易策略] link)
+8. Pay attention to the language of the page.",
+All links are redirected to the corresponding pages in selected  language,All links are redirected to the corresponding pages in EN language,Link,SCB,All,,,,,,
+87,Web 412,Retest,Major,"Win 11 Chrome 150
+Win 10 Chrome 152
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 154
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 154
+Linux Ubuntu 24 Chrome 148
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+Win 11 Chrome 157
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"Single phrase ""How to trade Pi coin"" split into dual <a> tags with conflicting href attributes on the ""Learn to trade crypto"" page when ASIC, CMA or SCB licenses and EN language are selected","1. Navigate to capital.com
+2. Select ASIC, CMA or SCB license (e.g. ASIC)
+3. Select EN language
+4. Hover over the [Markets] menu section
+5. Click on the [Cryptocurrencies] menu item in the [Our markets] menu title
+6. Scroll down to the ""Cryptocurrency FAQs"" block
+7. Click on the ""Cryptocurrency trading on Capital·com"" accordeon item
+8. Click on the [Learn more about cryptocurrency trading] link
+9. Scroll down to the ""Why trade CFDs with Capital.com?"" block
+10. Click on the [crypto course] link
+11. Scroll down to the ""Crypto trading for advanced traders"" block
+12. Pay attention to the [How to trade Pi coin] link","The [How to trade Pi coin] link redirects to the ""How to trade PI coin"" page
+(https://capital.com/en-au/learn/market-guides/trade-pi-coin)","The single text phrase is split into two separate links:
+clicking ""How to trade"" redirects to the ""What is Steem and how to trade it?"" page (https://capital.com/en-au/learn/market-guides/trade-steem),
+while clicking  ""Pi coin"" redirects to the ""How to trade PI coin"" page
+(https://capital.com/en-au/learn/market-guides/trade-pi-coin).",Link,"ASIC,
+CMA, SCB
+",All,,,,,,
+88,Web 417,Retest,Major,"Win 11 Chrome 150
+Win 10 Chrome 152
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 154
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 154
+Linux Ubuntu 24 Chrome 148
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+Win 11 Chrome 157
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 158
+Win 11 Chrome 159
+Win 10 Chrome 159",functional,"The [Learn more] link redirects to ""All resources"" page on the ""Trade CFDs"" page  when any license and any language are selected","1. Navigate to capital.com
+2. Select any license (e.g. SCB)
+3. Select EN language
+4. Hover over the [Trading] menu section
+5. Click on the [Trade CFDs] menu item in the [Trading] menu title
+6. Scroll down to the ""The standards behind the platform"" block
+7. Click on the [Learn more] link on the ""Security and regulation""","The ""Is Capital.com safe?"" page is opened
+(https://capital.com/en-int/security-measures)","The ""All resources"" page is opened
+(https://capital.com/en-int/learn)",Link,"ASIC,
+FCA,
+SCB,
+CMA,
+CYSEC",All,,,,,,
+89,Web 420,Retest,Major,"MacOS Tahoe Safari 26.5
+Win 11 Chrome 154
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 154
+Linux Rosa R12, Chrome 157
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+Win 11 Chrome 157
+Win 11 Chrome 158
+Win 11 Chrome 159
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159",functional,"The [Create an account] link redirects to the ""Web platform"" page in the ""Real-world examples of market price"" block on the ""Market price"" page when CMA or SCB license and EN language  are selected
+
+
+","1. Navigate to capital.com. 
+2. Select CMA or SCB license (e.g CMA). 
+3. Select EN  language.
+4. Hover over the [Trading] menu section.
+5. Click on the [All resources] menu item.
+6. Scroll down to the ""Trading for beginners"" block.
+7. Click on the [Go to glossary] link in the ""Glossary"" tile.
+8. Click on the [M] link in the alphabetical navigation.
+9. Scroll down to the ""Market price"" block.
+10. Click on the [Learn more] link.
+11. Scroll down to the end of the ""Real-world examples of market price"" block.
+12. Click on the [Create an account] link.
+13. Pay attention to the opened page.
+",
+The [Create an account] link redirects to the Sign Up form,"The [Create an account] link redirects to the ""Web platform"" page",Link,"CMA, SCB",All,,,,,,
+90,Loc 421,Retest,Major,"Win 10 Chrome 149
+Win 11 Chrome 154
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 154
+Linux Rosa R12, Chrome 157
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+Win 11 Chrome 157
+Win 11 Chrome 158
+Win 11 Chrome 159
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159",functional,"The [TradingView] link on the ""Прогноз цены на медь: мнения сторонних экспертов"" (Copper price forecast: Third-party outlook) page leads to a ""404 Not Found"" page when SCB, CySEC license and RU, DE, FR, NL, EL, IT languages are selected","1. Navigate to capital.com
+2. Select SCB or CySEC license (e.g. SCB)
+3. Select DE, NL, EL, IT language for CySEC license; RU, DE, FR language for SCB license (e.g. RU)
+4. Hover over the [Рынки] (Markets) menu section
+5. Click [Анализ рынка] (Market analysis) menu item in the [Информация о рынке] (Market info) menu title
+6. Scroll down to the ""Последние новости"" (Latest news) block
+7. Click the link in the [Прогноз цены на медь: мнения сторонних экспертов] (Copper price forecast: Third-party outlook) news item (10:35, 15 Январь 2026, 3 page)
+8. Scroll down to the ""Цена меди: технический обзор"" (Copper futures: technical overview) block
+9. Click the [TradingView] link
+10. Pay attention to the page","The ""TradingView technical analysis (Copper Futures)"" page is opened ","The page with ""404 Not Found"" error and the message ""This isn't the page you're looking for"" is opened",Link,"SCB, CySEC",All,,,,,,
+91,Loc 422,Retest,Major,"Win 11 Chrome 150
+Win 11 Chrome 154
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 154
+Linux Rosa R12, Chrome 157
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+Win 11 Chrome 157
+Win 11 Chrome 158
+Win 11 Chrome 159
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159",functional,"The [Naucz się handlować] (Learn to trade) anchor link is unresponsive due to missing target ID on the ""Ucz się"" (All resources) page when CySEC license and PL language are selected","1. Navigate to capital.com
+2. Select CySEC license
+3. Select PL language
+4. Hover over the [Handel] ""Trade & invest"" menu section
+5. Click on the [Ucz się] ""All resources"" menu item in the [Ucz się] ""Learn"" menu title
+6. Scroll down to the ""Beginning and strategies"" block
+7. Click on the [Naucz się handlować] (Learn to trade) link on the ""Chcesz doszlifować swoje strategie handlu?"" (Looking to sharpen your trading strategies?) tile","The page scrolls down to the target block ""Doświadczeni gracze giełdowi"" (Experienced traders)","The anchor link remains completely unresponsive upon click
+
+(the required id=""experiencedtraders"" attribute is missing in the target block.)",Link,CySEC,All,,,,,,
+92,Loc 423,Retest,Major,"Win 11 Chrome 152
+Win 11 Chrome 154
+MacOS Tahoe Safari 26.6.2
+Linux Rosa R12, Chrome 157
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+Win 11 Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 10 Chrome 159",functional,"The ""MetaTrader 5"" banner is missed on the ""MT5"" page when CYSEC license and NL language are selected",1. Navigate to capital.com
+2. Select CySEC license
+3. Select NL language
+4. Hover over the [Handelen & beleggen] (Trade & invest) menu section
+5. Click on the [MT5] menu item
+6. Pay attention to the banner,"The ""MetaTrader 5"" banner is displayed ","The ""Aan de slag in drie stappen"" (Three steps to get started) block is displayed instead of the banner ",Link,CySEC,All,,,,,,
+93,Web 428,Retest,Major,"Win 11 Chrome 150
+Win 11 Chrome 154
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 154
+Linux Rosa R12, Chrome 157
+Linux Ubuntu 24 Chrome 148
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+Win 11 Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 10 Chrome 159",functional,"The [Pro leverage] anchor link scrolls to the ""You may lose access to external dispute resolution."" tile on the ""Get pro account"" page when ASIC license and EN language are selected","1. Navigate to capital.com
+2. Select ASIC license
+3. Select EN language
+4. Hover over the [Trading] menu section
+5. Click on the [Get pro account] menu item in the [Trading] menu title
+6. Scroll down to the ""Available with a Pro account"" block
+7. Click on the [Pro leverage] anchor link on the ""Increased leverage"" tile
+8. Pay attention to the the page scrolling behavior","The [Pro leverage] anchor link scrolls to the ""Leverage on Professional accounts"" block.","The [Pro leverage] anchor link scrolls to the ""You may lose access to external dispute resolution."" tile in the ""Conditions that apply to a Professional account"" block.",Link,ASIC,All,,,,,,
+94,Web 429,Retest,Major,"Win 11 Chrome 152
+Win 11 Chrome 154
+MacOS Tahoe Safari 26.6.2
+Linux Rosa R12, Chrome 157
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+Win 11 Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 10 Chrome 159",functional,"The [Learn more] link redirects to the main page in the ""Support, diversification and market context"" block on the ""Invest in stocks and ETFs"" page when CySEC license and EN or EL language are selected","1. Navigate to capital.com
+2. Select CySEC license
+3. Select EN or EL language (e.g. EN)
+4. Hover over the [Trade & invest] menu section
+5. Click on the [Invest in stocks] menu item in the [Investing] menu title
+6. Scroll down to the ""Support, diversification and market context"" block
+7. Click on the [Learn more] anchor link on the ""More products. One platform"" tile
+8. Pay attention to the opened page","The ""Mobile app"" page is opened ",The main page is opened  ,Link,CySEC,All,,,,,,
+95,Web 431,Retest,Major,"Win 11 Chrome 152
+Win 11 Chrome 154
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 154
+Linux Rosa R12, Chrome 157
+Linux Ubuntu 24 Chrome 148
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+Win 11 Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 10 Chrome 159",functional,"The [here] anchor link scrolls to the ""Spread fee"" block on the ""Pricing"" page when FCA, ASIC, SCB or CMA license and any language are selected","1. Navigate to capital.com
+2. Select FCA, ASIC, SCB or CMA license (e.g., FCA)
+3. Select any language (e.g., EN)
+4. Click on the [Pricing] menu section
+5. Scroll down to the ""Trading fees"" block
+6. Click on the [here] anchor link in the table
+7. Pay attention to the the page scrolling behavior","The [here] anchor link scrolls to the ""Spread and overnight fees by instrument"" block.","The [here] anchor link scrolls to the ""Spread fee"" block.",Link,"FCA,
+ASIC,
+SCB,
+CMA",All,,,,,,
+Mobile,,,,,,,,,,,,,,,,,,
+2,Mob 44,Retest,Major,"Xiomi 17TPro Android 16 Chrome 149
+iPhone 13 Pro Max, iOS 26.3, Safari
+Realme 6s, Android 11, Chrome 158
+OnePlus Open, Androdi 16, Chrome 150
+iPhone 13 Pro Max, iOS 26.3, Safari      
+Realme 11 Android 15 Ch 150
+OPPO Reno4 Lite Android 12 Chrome 150
+HUAWEI Android 10 Chrome 150
+iPhone 15, iOS 26.6
+Xiomi Redmi Note 10 Pro Android 14 Chrome 159
+OPPO Reno14F Android 16 Chrome 152
+OPPO Reno14F Android 16 Chrome 154
+Samsung Tab S9 FE Android 17 Chrome 158
+iPhone 17, iOS 27.0.1, Safari
+iPhone 13, iOS 26.5.2 Safari
+ iPhone 16 promax iOS 26
+OPPO Reno14F Android 16 Chrome 156
+iPhone 17 pro, iOS 26.7.1
+iPhone 17, iOS 26.7.1
+OPPO Reno14F Android 16 Chrome 158
+iPhone 13 mini iOS 27.2.1
+OnePlus Open, Android 17, Chrome 158",functional," The [Explore demo trading] button is missing on the ""All the tools. No capital required"" banner on the ""demo account"" page when any license and language are selected","1.Navigate to capital.com.
+2.Select any license (e.g.SCB)  
+3.Select any language (e.g.EN)
+4.Tap the [Burger menu] button. 
+5. Tap the arrow next to the [Trading] menu section
+6. Tap the [Get demo account] menu item
+7. Pay attention to the [Explore demo trading] button on the ""All the tools. No capital required"" banner",The [Explore demo trading] button is displayed,The [Explore demo trading] button is missing,Link,FCA
+ASIC
+CMA
+SCB
+CySEC,All,,,,,,

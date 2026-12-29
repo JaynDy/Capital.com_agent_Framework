@@ -1,0 +1,571 @@
+,,,,,,Countries and licenses,,,,,,,,,,,,
+№,ID,Status
+(Retest/New),Severity,Environment,Functional / 
+non functional,Title,Steps,Expected Result,Actual Result,Link,License,"Role (unregistered, authorized, All)","""Telegram @nick
+reproduce""",Not available,Telegram @nick
+didn't reproduce,Bug didn't reproduce (environment),Date,Comments 
+96,Loc 438,Retest,Major,"Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 154
+Linux Rosa R12, Chrome 157
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+Win 11 Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The [Piaci útmutatók] (Market guides) link redirects to Regisrtation form/ Trading platform on the ""Tanuljon"" (All resources) page when CySEC licence and HU language are selected","1. Navigate to capital.com
+2. Select CySEC license
+3. Select HU language
+4. Hover over the [Kereskedés és befektetés] (Trade & invest) menu section
+5. Click on the [Tanuljon] (All resources) menu item in the [Tanuljon] (Learn) menu title
+6. Scroll down to the ""Kereskedés kezdőknek"" (Trading for beginners) block
+7. Click on the [Piaci útmutatók] (Market guides) link on the ""Piaci útmutatók"" (Market guides) tile
+8. Pay attention to the opened page","The ""Piaci útmutatók"" (Market guides) page is opened",Regisrtation form is opened
+OR
+Trading platform is opened (for authorised user),Link,CySEC,All,,,,,,
+97,Loc 439,Retest,Major,"Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 154
+Linux Rosa R12, Chrome 157
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+Win 11 Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The [تعرّف على المزيد حول تداول الأسهم] (Learn more about shares trading) link is displayed as a plain text on the ""الأسهم"" (Shares) page when CMA license and AR language are selected","1. Navigate to capital.com
+2. Select CMA license
+3. Select AR language
+4. Hover over the [الأسواق] (Markets) menu section
+5. Click on the [الأسهم] (Shares) menu item in the [الأسواق المتاحة] (Our markets) menu title
+6. Scroll down to the ""الأسئلة الشائعة حول الأسهم"" (Shares FAQs) block
+7. Click on the ""تداول الأسهم وصناديق المؤشرات المتداولة (ETFs) على Capital.com"" (Shares and ETF trading on Capital·com) accordeon item
+8. Pay attention to the [تعرّف على المزيد حول تداول الأسهم] (Learn more about shares trading) link","The [تعرّف على المزيد حول تداول الأسهم] (Learn more about shares trading) text is displayed as an active, clickable link",The [تعرّف على المزيد حول تداول الأسهم] (Learn more about shares trading) link is displayed as a plain text,Link,CMA,All,,,,,,
+98,Web 442,Retest,Major,"Win 11 Chrome 153
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 154
+Linux Rosa R12, Chrome 157
+Linux Ubuntu 24 Chrome 148
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+Win 11 Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 159",functional,"The ""Trading psychology"" tile is missing on the ""Expand your trading abilities"" block on the ""Technical analysis"" page when ASIC, SCB, CMA, CySEC licenses and any languages are selected","1. Navigate to capital.com.
+2. Select ASIC, SCB, CMA, CySEC license (e.g. ASIC).
+3. Select any language (e.g. EN).
+4. Hover over the [Trading] menu section.
+5. Click on the [Technical analysis] menu item in the [Learn] menu title.
+6. Scroll down to the ""Expand your trading abilities"" block.","The ""Trading psychology"" tile is displayed","The ""Trading psychology"" tile is missing",Link,"
+ASIC,
+SCB,
+CMA,
+CySEC",All,,,,,,
+99,Web 443,Retest,Major,"Win 11 Chrome 153
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 154
+Linux Rosa R12, Chrome 157
+Linux Ubuntu 24 Chrome 148
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+Win 11 Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The ""trading platforms"" text is displayed as plain text instead of a link on the ""Limitations of McGinley dynamic"" block on the ""McGinley dynamic indicator"" page when FCA license and EN language are selected","1. Navigate to capital.com.
+2. Select FCA license.
+3. Select EN language.
+4. Hover over the [Trading] menu section.
+5. Click on the [Technical analysis] menu item in the [Learn] menu title.
+6. Scroll down to the ""Indicators and oscillators guides"" block.
+7. Click on the [McGinley dynamic indicator guide] link.
+8. Scroll down to the ""Limitations of McGinley dynamic"" block.
+9. Pay attention to the ""trading platforms"" text.","The ""trading platforms"" text is displayed as a link","The ""trading platforms"" text is displayed as plain text",Link,FCA,All,,,,,,
+100,Web 444,Retest,Major,"Win 11 Chrome 153
+Win 10 Chrome 154
+Linux Rosa R12, Chrome 157
+Linux Ubuntu 24 Chrome 148
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.6.2
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The ""technical analysis"" text is displayed as plain text instead of a link on the ""How does the McGinley dynamic Indicator compare to other popular technical indicators?"" dropdown on the ""McGinley dynamic indicator"" page when FCA license and EN language are selected","1. Navigate to capital.com.
+2. Select FCA license.
+3. Select EN language.
+4. Hover over the [Trading] menu section.
+5. Click on the [Technical analysis] menu item in the [Learn] menu title.
+6. Scroll down to the ""Indicators and oscillators guides"" block.
+7. Click on the [McGinley dynamic indicator guide] link.
+8. Scroll down to the ""FAQs"" block.
+9. Click on the [How does the McGinley dynamic Indicator compare to other popular technical indicators?] dropdown.
+10. Pay attention to the ""technical analysis"" text.","The ""technical analysis"" text is displayed as a link","The ""technical analysis"" text is displayed as plain text",Link,FCA,All,,,,,,
+101,Web 445,Retest,Major,"Win 11 Chrome 153
+Win 10 Chrome 154
+Linux Rosa R12, Chrome 157
+Linux Ubuntu 24 Chrome 148
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 10 Chrome 156
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.6.2
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The [stop-loss orders] link redirect to the ""Pricing"" page in the ""Advanced range trading strategies"" block on the ""Support and resistance levels: A comprehensive guide for CFD traders"" page when any licenses and EN language are selected","1. Navigate to capital.com.
+2. Select ASIC, SCB, CMA, FCA, CySEC license (e.g. ASIC).
+3. Select EN language.
+4. Hover over the [Trading] menu section.
+5. Click on the [Technical analysis] menu item in the [Learn] menu title.
+6. Scroll down to the ""Patterns and strategies articles"" block.
+7. Click on the [Support and resistance guide] link.
+8. Scroll down to the ""Advanced range trading strategies"" block.
+9. Click on the [stop-loss orders] link.
+10. Pay attention to the page.",The [stop-loss orders] link redirect to the corresponding page,"The [stop-loss orders] link redirect to the ""Pricing"" page",Link,All,All,,,,,,
+102,Web 446,Retest,Major,"Win 11 Chrome 153
+Win 10 Chrome 154
+Linux Rosa R12, Chrome 157
+Linux Ubuntu 24 Chrome 148
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.6.2
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The ""trading strategies"" text is displayed as plain text instead of a link in the ""Using support and resistance in trading"" block on the ""Support and resistance levels: A comprehensive guide for CFD traders"" page when CMA, FCA, CySEC, SCB licenses and EN language are selected","1. Navigate to capital.com.
+2. Select CMA, FCA, CySEC, SCB license (e.g. CMA).
+3. Select EN language.
+4. Hover over the [Trading] menu section.
+5. Click on the [Technical analysis] menu item in the [Learn] menu title.
+6. Scroll down to the ""Patterns and strategies articles"" block.
+7. Click on the [Support and resistance guide] link.
+8. Scroll down to the ""Using support and resistance in trading"" block.
+9. Pay attention to the ""trading strategies"" text.","The ""trading strategies"" text is displayed as a link","The ""trading strategies"" text is displayed as plain text",Link,"CMA, FCA, CySEC, SCB",All,,,,,,
+103,Web 449,Retest,Major,"Win 11 Chrome 153
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.6.2
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The ""Смежные рынки"" (Related markets) widget is missing on the ""US100"" page when SCB license and RU language are selected","1. Navigate to capital.com.
+2. Select SCB license.
+3. Select RU language.
+4. Click on the [Ценообразование] (Trading) menu section.
+5. Scroll down to the ""Спреды и ставка за финансирование овернайт по инструментам"" (Spread and overnight fees by instrument) block.
+6. Search for the ""US100"" trading tool and click it.","The ""Смежные рынки"" (Related markets) widget is displayed ","The ""Смежные рынки"" (Related markets) widget is missing",Link,SCB,All,,,,,,
+104,Web 450,Retest,Major,"Win 11 Chrome 153
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.6.2
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The ""Смежные рынки"" (Related markets) widget is missing on the ""Oil - Crude"" page when SCB license and RU language are selected","1. Navigate to capital.com.
+2. Select SCB license.
+3. Select RU language.
+4. Click on the [Ценообразование] (Trading) menu section.
+5. Scroll down to the ""Спреды и ставка за финансирование овернайт по инструментам"" (Spread and overnight fees by instrument) block.
+6. Search for the ""Oil - Crude"" trading tool and click it.","The ""Смежные рынки"" (Related markets) widget is displayed ","The ""Смежные рынки"" (Related markets) widget is missing",Link,SCB,All,,,,,,
+105,Web 451,Retest,Major,"Win 11 Chrome 153
+MacOS Tahoe Safari 26.5.2
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.6.2
+MacOS Tahoe Safari 27
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The ""Смежные рынки"" (Related markets) widget is missing on the ""Oil - Brent"" page when SCB license and RU language are selected","1. Navigate to capital.com.
+2. Select SCB license.
+3. Select RU language.
+4. Click on the [Ценообразование] (Trading) menu section.
+5. Scroll down to the ""Спреды и ставка за финансирование овернайт по инструментам"" (Spread and overnight fees by instrument) block.
+6. Select the ""Oil - Brent"" trading tool and click it.","The ""Смежные рынки"" (Related markets) widget is displayed ","The ""Смежные рынки"" (Related markets) widget is missing",Link,SCB,All,,,,,,
+106,Web 453,Retest,Major,"Win 11 Chrome 154
+Xiaomi Redmi Note 10 Pro, Android 14 Chrome 154
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.6.2
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The [Create an account] button is missed on the ""Relative strength index"" page when FCA license and EN language are selected","1. Navigate to capital.com.
+2. Select FCA license.
+3. Select EN language.
+4. Hover over the [Trading] menu section.
+5. Click on the [Technical analysis] menu item in the [Learn] menu title.
+6. Scroll down to the ""Indicators and oscillators guides"" block.
+7. Click on the [Relative strength index guide] link.
+8. Scroll down to the ""Backtesting and performance stats"" block.",The [Create an account] button is displayed ,The [Create an account] button is missed,Link,FCA,All,,,,,,
+107,Web 455,Retest,Major,"Win 11 Chrome 155
+Xiaomi Redmi Note 10 Pro, Android 14 Chrome 155
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.6.2
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The ""fear and greed"" text is displayed as plain text in the ""Who invented Heikin-Ashi candlesticks?"" block on the ""Heikin-Ashi candlesticks"" page when ASIC, CMA, CySEC licenses and EN language are selected","1. Navigate to capital.com.
+2. Select ASIC, CMA, CySEC license (e.g. ASIC).
+3. Select EN language.
+4. Hover over the [Trading] menu section.
+5. Click on the [Technical analysis] menu item in the [Learn] menu title.
+6. Scroll down to the ""Patterns and strategies articles"" block.
+7. Click on the [Heikin-Ashi candlesticks guide] link.
+8. Scroll down to the ""Who invented Heikin-Ashi candlesticks?"" block.
+9. Pay attention to the ""fear and greed"" text.","The ""fear and greed"" text is displayed as a link","The ""fear and greed"" text is displayed as plain text",Link,"ASIC, CMA, CYSEC",All,,,,,,
+108,Web 456,Retest,Major,"Win 11 Chrome 155
+Xiaomi Redmi Note 10 Pro, Android 14 Chrome 155
+MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.5.2
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.6.2
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The ""forex"", ""commodities"", ""stocks"", ""indices"" texts are displayed as plain text  instead of a link in the ""Why are Heikin-Ashi candlesticks useful for traders?"" block on the ""Heikin-Ashi candlesticks"" page when FCA license and EN language are selected","1. Navigate to capital.com.
+2. Select FCA license.
+3. Select EN language.
+4. Hover over the [Trading] menu section.
+5. Click on the [Technical analysis] menu item in the [Learn] menu title.
+6. Scroll down to the ""Patterns and strategies articles"" block.
+7. Click on the [Heikin-Ashi candlesticks guide] link.
+8. Scroll down to the ""Why are Heikin-Ashi candlesticks useful for traders?"" block.
+9. Pay attention to the ""forex"", ""commodities"", ""stocks"", ""indices"" texts.","The ""forex"", ""commodities"", ""stocks"", ""indices"" texts are displayed as a links","The ""forex"", ""commodities"", ""stocks"", ""indices"" texts are displayed as plain text",Link,FCA,All,,,,,,
+109,Web 457,Retest,Major,"Win 10 Chrome 152
+iPhone 13 Pro Max, 26.3, Safari
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.6.2
+MacOS Tahoe Safari 27
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"""This content has been permanently removed"" error is displayed after clicking the [XS.com] link in the ""Top 20 strongest currencies in the world"" block on the ""Strongest currencies in the world"" page when FCA, CMA, CySEC, SCB or ASIC license and EN language are seleced","1. Navigate to capital.com
+2. Select FCA, CMA, SCB, CySEC or ASIC license (e.g. FCA)
+3. Select EN language
+4. Scroll down to the footer
+5. Click on the [Sitemap] link
+6. Scroll down to the ""Markets"" block
+7. Click on the [Strongest currencies in the world] link
+8. Scroll down to the ""Top 20 strongest currencies in the world"" block
+9. Click on the [XS.com] link
+10. Pay attention to the page
+","The corresponding page is opened 
+""https://www.xs.com/en/blog/strongest-currencies-in-the-world/""","""This content has been permanently removed"" error is displayed",Link,FCA
+ASIC
+CySEC
+CMA
+SCB,All,,,,,,
+110,Web 458,Retest,Major,"Win 11 Chrome 155
+Win 10 Chrome 156
+iPhone 13 Pro Max, 26.3, Safari
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.6.2
+MacOS Tahoe Safari 27
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The [back month] link leads to a 404 error on the ""Markets pricing"" page when any license and any language (except CYSEC and ASIC) are selected","1. Navigate to capital.com
+2. Select any license, except CYSEC and ASIC
+3. Select any language (e.g., EN)
+4. Hover over the [Markets] menu section.
+5. Click on the [Markets pricing] menu item in the [Market info] menu title.
+6. Scroll down to the ""Commodities and the VIX index"" block.
+7. Click on the [back month] link",The corresponding Help Center article containing information on overnight fees and adjustments for spot commodities is opened,"404 error page with the message ""The page you were looking for doesn't exist"" is opened",Link,"FCA, SCA, SCB, ASIC,
+CySEC",All,,,,,,
+111,Web 459,Retest,Major,"Win 11 Chrome 155
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.6.2
+MacOS Tahoe Safari 27
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 159",functional,"The [Open an account] button is missing in the ""IPO trading"" banner on the ""IPO trading"" page when FCA license and EN language are selected ","1. Navigate to capital.com
+2. Select FCA license
+3. Select EN language
+4. Scroll down to the Footer
+5. Click on the [IPO Trading] link in the [Trading] menu section
+6. Pay attention to the ""IPO trading"" banner",The [Open an account] button is displayed,The [Open an account] button is missing,Link,FCA,All,,,,,,
+112,Web 460,Retest,Major,"Win 11 Chrome 155
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.6.2
+MacOS Tahoe Safari 27
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 159",functional,"The [Open an account] button is missing in the ""Learn more about IPO trading"" block on the ""IPO trading"" page when FCA license and EN language are selected ","1. Navigate to capital.com
+2. Select FCA license
+3. Select EN language
+4. Scroll down to the Footer
+5. Click on the [IPO Trading] link in the [Trading] menu section
+6. Scroll down to the ""Learn more about IPO trading"" block
+7. Pay attention to the [Open an account] button",The [Open an account] button is displayed,The [Open an account] button is missing,Link,FCA,All,,,,,,
+113,Web 461,Retest,Major,"Win 11 Chrome 155
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.6.2
+MacOS Tahoe Safari 27
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The [Yahoo Finance / Reuters] link leads to a 404 error on the ""IPO earnings to watch as 2026 listings take shape"" page when FCA, ASIC, CMA, SCB or CySEC license and EN language are selected","1. Navigate to capital.com
+2. Select any license (e.g. FCA)
+3. Select EN language
+4. Scroll down to the Footer
+5. Click on the [IPO Trading] link in the [Trading] menu section
+6. Scroll down to the ""Learn more about IPO trading"" block
+7. Click on the [More] link in the ""Upcoming IPOs"" tile
+8. Scroll down to the ""Upcoming IPOs in the UK"" block
+9. Click on the [Yahoo Finance / Reuters] link","The corresponding news article source regarding Shein's IPO plans (dated July 8, 2025) on Yahoo Finance or Reuters is opened","404 error page with the message ""That page can't be found."" is opened",Link,FCA
+ASIC
+CySEC
+CMA
+SCB,All,,,,,,
+114,Web 462,Retest,Major,"Win 11 Chrome 155
+Xiaomi Redmi Note 10 Pro, Android 14 Chrome 155
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.6.2
+MacOS Tahoe Safari 27
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The ""CFDs"" texts is displayed as plain text  instead of a link in the ""How to trade using Heikin-Ashi candlesticks"" block on the ""Heikin-Ashi candlesticks"" page when FCA license and EN language are selected","1. Navigate to capital.com.
+2. Select FCA license.
+3. Select EN language.
+4. Hover over the [Trading] menu section.
+5. Click on the [Technical analysis] menu item in the [Learn] menu title.
+6. Scroll down to the ""Patterns and strategies articles"" block.
+7. Click on the [Heikin-Ashi candlesticks guide] link.
+8. Scroll down to the ""How to trade using Heikin-Ashi candlesticks"" block.
+9. Pay attention to the ""CFDs"" text.","The ""CFDs"" text is displayed as a link","The ""CFDs"" text is displayed as plain text",Link,FCA,All,,,,,,
+115,Web 463,Retest,Major,"Win 11 Chrome 155
+Xiaomi Redmi Note 10 Pro, Android 14 Chrome 155
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.6.2
+MacOS Tahoe Safari 27
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The ""RSI"" texts is displayed as plain text  instead of a link in the ""Limitations of the Heikin-Ashi candlestick technique"" block on the ""Heikin-Ashi candlesticks"" page when FCA license and EN language are selected","1. Navigate to capital.com.
+2. Select FCA license.
+3. Select EN language.
+4. Hover over the [Trading] menu section.
+5. Click on the [Technical analysis] menu item in the [Learn] menu title.
+6. Scroll down to the ""Patterns and strategies articles"" block.
+7. Click on the [Heikin-Ashi candlesticks guide] link.
+8. Scroll down to the ""Limitations of the Heikin-Ashi candlestick technique"" block.
+9. Pay attention to the ""RSI"" text.","The ""RSI"" text is displayed as a link","The ""RSI"" text is displayed as plain text",Link,FCA,All,,,,,,
+116,Web 466,Retest,Major,"Win 11 Chrome 155
+MacOS Tahoe Safari 26.6.2
+MacOS Tahoe Safari 27
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The [Day traders], [Swing traders], [Position traders] links are rendered as a plain text on the ""Hull moving average"" page when FCA license and EN language are selected","1. Navigate to capital.com.
+2. Select FCA license.
+3. Select EN language.
+4. Hover over the [Trading] menu section.
+5. Click on the [Technical analysis] menu item in the [Learn] menu title.
+6. Scroll down to the ""Moving averages articles "" block.
+7. Click on the [Hull moving average guide] link
+8. Scroll down to the ""Hull moving average settings for trading"" block
+9. Pay attention to the [Day traders], [Swing traders], [Position traders] links","The ""Day traders"", ""Swing traders"", ""Position traders"" text are displayed as links","The [Day traders], [Swing traders], [Position traders] links are rendered as a plain text.
+The <a> tag with the hyperlink is missing in the HTML markup.",Link,FCA,All,,,,,,
+117,Web 470,Retest,Major,"MacOS Tahoe Safari 27
+MacOS Tahoe Safari 26.6.2
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The ""404 - page not found"" page is opened after clicking the [Binance documentation] link on the ""What are BEP-20 tokens?"" page, when any license and EN language are selected. ","1. Navigate to capital.com. 
+2. Select any license (e.g. FCA).
+3. Select EN language.
+4. Hover over the [Trading] menu section. 
+5. Click the [All resources] menu item in the [Learn] menu title.
+6. Scroll down to ""Trading for beginners"" block.
+7. Click [Go to glossary] link in the ""Glossary"" tile.
+8. Click [B] link.
+9. Scroll down to ""BEP-20 tokens"".
+10. Click the [Learn more] link.
+11. Click the [Binance documentation] link.
+12. Pay attention that the ""404 - page not found"" page is opened.","The ""Binance documentation"" page is opened","The ""404 - page not found"" page is opened",Link,FCA
+ASIC
+CySEC
+CMA
+SCB,All,,,,,,
+118,Web 472,Retest,Major,"Win 11 Chrome 155
+Xiaomi Redmi Note 10 Pro, Android 14 Chrome 155
+MacOS Tahoe Safari 26.6.2
+MacOS Tahoe Safari 27
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The ""moving average"" text is displayed as a plain text in the ""What is ALMA trading strategy?"" block on the ""Arnaud Legoux moving average"" page when FCA license and EN language are selected","1. Navigate to capital.com.
+2. Select FCA license.
+3. Select EN language.
+4. Hover over the [Trading] menu section.
+5. Click on the [Technical analysis] menu item in the [Learn] menu title.
+6. Scroll down to the ""Moving averages articles"" block.
+7. Click on the [Arnaud Legoux guide] link.
+8. Scroll down to the ""What is ALMA trading strategy?"" block.
+9. Pay attention to the ""moving average"" text in the second paragraph of the block.","The ""moving average"" text is displayed as a link","The ""moving average"" text is displayed as a plain text",Link,FCA,All,,,,,,
+119,Web 473,Retest,Major,"Win 11 Chrome 155
+Xiaomi Redmi Note 10 Pro, Android 14 Chrome 155
+MacOS Tahoe Safari 26.6.2
+MacOS Tahoe Safari 27
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159
+",functional,"The ""other technical analysis tools"" text is displayed as a plain text in the ""ALMA trading strategies"" block on the ""Arnaud Legoux moving average"" page when FCA license and EN language are selected","1. Navigate to capital.com.
+2. Select FCA license.
+3. Select EN language.
+4. Hover over the [Trading] menu section.
+5. Click on the [Technical analysis] menu item in the [Learn] menu title.
+6. Scroll down to the ""Moving averages articles"" block.
+7. Click on the [Arnaud Legoux guide] link.
+8. Scroll down to the ""ALMA trading strategies"" block.
+9. Pay attention to the ""other technical analysis tools"" text.","The ""other technical analysis tools"" text is displayed as a link","The ""other technical analysis tools"" text is displayed as a plain text",Link,FCA,All,,,,,,
+120,Web 480,Retest,Major,"MacOS Tahoe Safari 27
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Win 11 Chrome 159",functional,"The ""Profile isn't available"" page is opened after clicking on the [Instagram] icon in the Footer when CMA, ASIC licenses and EN or AR language are selected","1. Navigate to capital.com
+2. Select CMA, ASIC license (e.g. CMA)
+3. Select EN language
+4. Scroll down to the Footer
+5. Click on the [Instagram] icon
+6. Pay attention to the opened page","The ""Capital.com"" page on Instagram is opened","The ""Profile isn't available"" page is opened ",Link,"CMA, ASIC",All,,,,,,
+121,Loc 481,Retest,Major," MacOS Tahoe Safari 27
+Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 159",Non functional,"The ""Commencer à trader Gold"" (Start trading Gold) sticky CTA bar is missed on the trading instrument page when CySEC license and any language (except EN) are selected","1. Navigate to capital.com
+2. Select CySEC license
+3. Select any language, except EN (e.g.FR)
+4. Click on the [Tarification] (Pricing) menu section
+5. Click on the [CFD et Knock-Out] (CFD and Knock-Out) tab
+6. Click on the [Gold] trading instrument in the ""Frais de spread et de financement overnight par instrument"" (Spread and overnight fees by instrument) block
+7. Scroll down the page
+8. Pay attention to the bottom of the screen",The sticky CTA bar with the trading instrument title and the [Get started] button is displayed,The sticky CTA bar with the trading instrument title and the [Get started] button is not displayed,Link,CySEC,All,,,,,,
+122,Loc 489,Retest,Major,"Win 11 Chrome 158
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 159",functional,"The [Dowiedz się więcej o handlu akcjami] (Learn more about shares trading) link is displayed as a plain text on the ""Akcje"" (Shares) page when CYSEC license and any language except EN are selected","1. Navigate to capital.com
+2. Select CYSEC license
+3. Select PL, DE, EL, FR, HU, IT, NL or RO language (e.g. PL)
+4. Hover over the [Rynki] (Markets) menu section
+5. Click on the [Akcje] (Shares) menu item in the [Nasze rynki] (Our markets) menu title
+6. Scroll down to the ""Często zadawane pytania dotyczące akcji"" (Shares FAQs) block
+7. Click on the ""Handel akcjami i funduszami ETF na Capital.com"" (Shares and ETF trading on Capital·com) accordeon item
+8. Pay attention to the [Dowiedz się więcej o handlu akcjami] (Learn more about shares trading) link","The [Dowiedz się więcej o handlu akcjami] (Learn more about shares trading) text is displayed as an active, clickable link",The [Dowiedz się więcej o handlu akcjami] (Learn more about shares trading) link is displayed as a plain text,Link,CySEC,All,,,,,,
+123,Loc 490,Retest,Major,"MacOS Tahoe Safari 27.2
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 159",functional,The 404 page is opened after clicking on the [MT5] link in the main banner on the main page when CYSEC or SCB license and FR language are selected,"1. Navigate to capital.com
+2. Select CYSEC or SCB license
+3. Select FR language
+4. Click on the [MT5] link in the main banner
+5. Pay attention to the opened page","The ""MetaTrader 5"" page is opened","The ""404 Page non trouvée"" (404 Page not found) page is opened",Link,"CYSEC, SCB",All,,,,,,
+124,Loc 495,Retest,Major,"MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 159",functional,"The ""Tranzacționarea ETF-urilor explicată"" (ETF trading explained) page is opened after clicking on the [Ghiduri de analiză tehnică] (Technical analysis guides) link on the ""Învățați"" (Learn) page when RO language and CYSEC license are selected","1. Navigate to capital.com
+2. Select CYSEC license
+3. Select RO language
+4. Hover over the [Tranzacționare și investiții] (Trade & invest) menu section
+5. Click on the [Învățați] (Learn) menu item in the same menu title
+6. Scroll down to the ""Traderi experimentați"" (Experienced traders) block
+7. Click on the [Ghiduri de analiză tehnică] (Technical analysis guides) link
+8. Pay attention to the opened page",A page with technical analysis guides is opened,"The ""Tranzacționarea ETF-urilor explicată: Cum să tranzacționați ETF-uri"" (ETF trading explained)"" page is opened ",Link,CySEC,All,,,,,,
+125,Web 496,Retest,Major,"MacOS Golden Gate Safari 27.2
+Win 10 Chrome 159
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 159",functional,"The trading platform with the Login form is opened instead of the Sign Up form after clicking on the [Trade on desktop] button in the ""Every screen. One system."" block on the main page when any license and any language are selected","1. Navigate to capital.com
+2. Select any license (e.g.CMA) 
+3. Select any language (e.g EN)
+4. Scroll down to the ""Every screen. One system."" block
+5. Click on the [Trade on desktop] button
+6. Pay attention to the opened page",The Sign Up form is opened,The trading platform page is opened with the Login form,Link,"CMA, FCA, CySEC, ASIC, SCB","unregistered, unauthorized",,,,,,
+126,Loc 492,New,Major,Win 11 Chrome 158
+Win 11 Chrome 159,functional,"Hero banner and glossary terms are missing on the ""glossary"" page when CySEC license and EL, PL, DE, HU, IT, NL, RO languages are selected","1. Navigate to capital.com
+2. Select CySEC license
+3. Select EL, PL, DE (Germany), HU, IT, NL or RO language (e.g. PL)
+4. Scroll down to the Footer
+5. Click on the [Słownik finansowy] (Glossary) menu item in the  [Handel i inwestowanie] (Trading) menu section","Hero banner and localized glossary terms are displayed
+or
+the ""glossary"" page is unavailable/hidden if not localized for these languages",Hero banner and glossary terms are missing; an empty state icon  without any text is displayed under the alphabet bar,Link,CySEC,All,,,,,,
+127,Loc 494,New,Major,MacOS Golden Gate Safari 27.2
+Win 11 Chrome 159,functional,"The ""CFD-uri vs. Tranzacționarea acțiunilor reale"" (CFDs vs real shares) page is opened after clicking on the [Ghid psihologic de tranzacționare] (Trading psychology guide) link on the ""Învățați"" (Learn) page when RO language and CYSEC license are selected","1. Navigate to capital.com
+2. Select CYSEC license
+3. Select RO language
+4. Hover over the [Tranzacționare și investiții] (Trade & invest) menu section
+5. Click on the [Învățați] (Learn) menu item in the same menu title
+6. Scroll down to the ""Traderi experimentați"" (Experienced traders) block
+7. Click on the [Ghid psihologic de tranzacționare] (Trading psychology guide) link
+8. Pay attention to the opened page",A page with trading psychology guides is opened,"The ""CFD-uri vs. Tranzacționarea acțiunilor reale"" (CFDs vs real shares)"" page is opened ",Link,CySEC,All,,,,,,
+Mobile,,,,,,,,,,,,,,,,,,
+3,Mob 46,Retest,Major,"iPhone 13 Pro, iOS 26
+iPhone 11 Safari 26
+iPhone 14 pro iOS 26.3 Safari
+OPPO Reno4 Lite Android 12 Chrome 150 
+HUAWEI P30, Android 10 Chrome 150
+iPhone 13 Pro Max, iOS 26.3, Safari
+Realme 6s, Android 11, Chrome 157
+Linux Rosa R12, Chrome 157
+Xiaomi Redmi Note 10 Pro, Android 14, Chrome 157
+iPhone 15 iOS 26.5
+OPPO Reno14 F Android 16 Chrome 152 
+iPhone 15 iOS 26.6.1
+OPPO Reno14F Android 16 Chrome 153
+OnePlus Open, Android 16, Chrome 154
+iPhone 17 pro, iOS 26.7.1
+iPhone 17, iOS 27.0.1
+iPhone 16 promax iOS 26
+iPhone 13 iOS 26.5.2
+OPPO Reno14F Android 16 Chrome 156
+iPhone 17 iOS 27.0.1
+iPhone 13 iOS 26.5.2
+OPPO Reno14F Android 16 Chrome 158
+iPhone 13 mini iOS 27.2.1
+OnePlus Open, Android 17, Chrome 158",functional,"The [Try demo] button is not displayed in the ""CFD trading calculator"" banner on the ""CFD trading calculator"" page when any license and any language are selected on mobile","1. Navigate to capital.com on mobile
+2. Select any license (e.g. FCA)
+3. Select any language (e.g. EN)
+4. Tap the search icon
+5. Enter ""CFD trading calculator"" in the search field
+6. Tap the ""CFD trading calculator"" search result
+7. Pay attention to the ""CFD trading calculator"" banner","The [Try demo] button is displayed in the ""CFD trading calculator"" banner.","The [Try demo] button is not displayed in the ""CFD trading calculator"" banner.",Link,FCA
+ASIC
+CMA
+SCB
+CySEC,All,,,,,,

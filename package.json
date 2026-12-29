@@ -1,0 +1,24 @@
+{
+  "name": "capital-retest-framework",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Retest of release bugs on capital.com with Playwright",
+  "scripts": {
+    "list": "node scripts/run.js --list",
+    "retest": "node scripts/run.js",
+    "report": "node scripts/report.js",
+    "apply:dry": "node scripts/apply-to-sheet.js --dry-run",
+    "apply": "node scripts/apply-to-sheet.js",
+    "selftest": "node scripts/selftest.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.17.0"
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.6",
+    "csv-stringify": "^6.5.2"
+  }
+}

@@ -1,0 +1,110 @@
+name: Retest
+
+on:
+  workflow_dispatch:
+    inputs:
+      team:
+        description: 'Team (1, 2, 3 or a list like 1,2)'
+        required: true
+        default: '1'
+      id:
+        description: 'Bug IDs, optional (e.g. "Web 380,Web 32"). Empty = all bugs of the team that have a spec'
+        required: false
+        default: ''
+      level:
+        description: 'main = only the main combination; all = main, then levels 1 and 2'
+        type: choice
+        options: [all, main, '1', '2']
+        default: all
+
+jobs:
+  retest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    env:
+      CI: true
+      BUGS_DIR: data
+      PW_CHANNEL: chromium
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+          cache: npm
+
+      - name: Setup Java (for Allure)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      # REPRODUCED and BLOCKED are failed tests, so this step can fail: the next steps still run.
+      - name: Run retests
+        continue-on-error: true
+        env:
+          TEAM: ${{ inputs.team }}
+          IDS: ${{ inputs.id }}
+          LEVEL: ${{ inputs.level }}
+        run: |
+          args=(--team "$TEAM" --level "$LEVEL")
+          if [ -n "$IDS" ]; then args+=(--id "$IDS"); fi
+          node scripts/run.js "${args[@]}"
+
+      - name: Build results.csv
+        if: always()
+        run: node scripts/report.js
+
+      - name: Results in the run summary
+        if: always()
+        run: |
+          {
+            echo '## Retest results'
+            echo
+            if [ -f results/results.csv ]; then
+              node -e "
+                const { parse } = require('csv-parse/sync');
+                const rows = parse(require('fs').readFileSync('results/results.csv', 'utf8'), { columns: true });
+                const cols = Object.keys(rows[0] ?? {});
+                const cell = (v) => String(v ?? '').replace(/\|/g, '\\\\|').replace(/\r?\n/g, '<br>');
+                console.log('| ' + cols.join(' | ') + ' |');
+                console.log('|' + cols.map(() => '---').join('|') + '|');
+                for (const r of rows) console.log('| ' + cols.map((c) => cell(r[c])).join(' | ') + ' |');
+              "
+            else
+              echo 'No results.csv.'
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Generate Allure report (single file)
+        if: always()
+        run: npx allure generate allure-results --single-file --clean -o allure-report
+
+      - name: Upload Allure report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: allure-report
+          path: allure-report/
+          retention-days: 14
+
+      - name: Upload retest results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: retest-results
+          path: |
+            results/coverage.csv
+            results/results.csv
+            results/screenshots/
+          retention-days: 14

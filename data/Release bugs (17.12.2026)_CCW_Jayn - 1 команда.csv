@@ -1,0 +1,1025 @@
+,,,,,,Countries and licenses,,,,,,,,,,,,
+№,ID,Status
+(Retest/New),Severity,Environment,Functional / 
+non functional,Title,Steps,Expected Result,Actual Result,Link,License,"Role (unregistered, authorized, All)","""Telegram @nick
+reproduce""",Not available,Telegram @nick
+didn't reproduce,Bug didn't reproduce (environment),Date,Comments 
+1,Web 380,Retest,Major,"Ubuntu 24, Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+MacOS Monterey Safary 17.6
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+Linux Rosa R12, Chrome 157
+MacOS Golden Gate Safari 27.2",functional,"Unable to access the site in the block “How can we help?” when clicking on the link  “More” (in the blocks “My account”, “Deposits and withdrawals”, “Platforms and charts”, “Trading”, “Updates”) on CMA, CYSEC lisences.","1. Navigate to Capital.com
+2. Select CMA or CYSEC license (UAE)
+3. Select EN language
+3. Hover over menu section [About] 
+4. Click the menu item [Help centre] of the menu title [Help]
+5. Click the link [Learn more] in block ""My account""
+6. Scroll down to the ""Social media"" block
+7. Alternate click the buttons [Facebook], [Twitter], [YouTube], [Linkedin], [Instagram]
+8. Click the link [Learn more] in block ""Deposits and withdrawals""
+9. Scroll down to the ""Social media"" block
+10. Alternate click the buttons [Facebook], [Twitter], [YouTube], [Linkedin], [Instagram]
+11. Click the link [Learn more] in block ""Platforms and charts""
+12. Scroll down to the ""Social media"" block
+13. Alternate click the buttons [Facebook], [Twitter], [YouTube], [Linkedin], [Instagram]
+14. Click the link [Learn more] in block ""Trading""
+15. Scroll down to the ""Social media"" block
+16. Alternate click the buttons [Facebook], [Twitter], [YouTube], [Linkedin], [Instagram]
+17. Click the link [Learn more] in block ""Updates""
+18. Scroll down to the ""Social media"" block
+19. Alternate click the buttons [Facebook], [Twitter], [YouTube], [Linkedin], [Instagram]",The pages:
+https://www.facebook.com/capitalcom/
+https://x.com/capitalcom
+https://www.youtube.com/channel/UCn65Ma-zHYgnr56LPAwWDTw
+https://www.linkedin.com/company/capital.com
+https://www.instagram.com/accounts/login/?next=%2Faccounts%2Flogout%2F
+are opened,The pages:
+https://www.facebook.com/capitalcom/
+https://x.com/capitalcom
+https://www.youtube.com/channel/UCn65Ma-zHYgnr56LPAwWDTw
+https://www.linkedin.com/company/capital.com
+https://www.instagram.com/accounts/login/?next=%2Faccounts%2Flogout%2F
+aren't opened,Link,"CMA, CYSEC",All,,,,,,
+,,,,,,,2025,,,,,,,,,,,
+2,Web 32,Retest,Major,"MacOS Ventura 13 Safari 18 
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+MacOS Monterey Safary 17.6
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Linux Ubuntu 24 Chrome 148
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The link [(FY) 2020] leads to page with text ""Page www.iairgroup.com was not found"" in block ""IAG - GBP Company profile"" when selected CMA, SCB or CySEC licenses","1. Navigate to capital.com
+2. Select CMA, SCB, CySEC licenses (e.g.SCB)
+3. Select language EN
+4. Hover over to menu section [Markets]
+5. Click to menu item [Shares]
+6. Scroll page down to the ""Shares and ETF markets"" block
+7. Entry to field ""Search"":  ""IAG""
+8. Select search result:  ""International Consolidated Airlines Group SA - GBP - IAG CFD"" 
+9. Scroll page down to the paragraph ""However, the COVID-19.....""
+10. Click to link [(FY) 2020]","The link [(FY) 2020] leads to page with .pdf document
+OR
+After clicking on the link [(FY) 2020], a PDF file was downloaded.","The link [(FY) 2020] leads to page with text ""Page www.iairgroup.com was not found""
+OR
+After clicking on the link [(FY) 2020] a PDF file was downloaded, but it is empty
+OR
+The modal window with message ""The file “interim-management-report-for-full-year-to-december-31-2020.pdf” could not be opened because it is empty.""  is opened ",Link,"SCB, CySEC ",All,,,,,,
+3,Web 240,Retest,Major,"MacBook Pro 14 Safari 26
+Ubuntu 24, Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+MacOS Monterey Safary 17.6
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"Link [Yahoo Finance UK] leads to a page with message ""That page can't be found"" when EN language and CMA, ASIC, SCB or CYSEC license are selected","1. Navigate to capital.com
+2 Select CMA, ASIC, SCB or CYSEC licence (eg. CMA)
+3. Select EN language
+4. Hover over menu section [Markets]
+5. Click on the menu item [Market analysis]
+6. Click the Search button
+7. Enter name of the article ""Rolls-Royce share price forecast: third- party price target"" (11.03.2025. page 26) and click
+8. Scroll down to the block ""Rolls-Royce share price prediction""
+9. Click on the link [Yahoo Finance UK]
+10. (if available) Click the ""Accept all"" or ""Reject all"" buttons on the ""Yahoo"" pop-up",The page with the article is opened,"The page is opened with error 404 and message ""That page can't be found"" or blank page is opened",Link,CMA
+CYSEC
+SCB
+ASIC,All,,,,,,
+4,Web 247,Retest,Major,"Win 11 Chrome 149
+MacBook Pro 14 Safari 26
+Ubuntu 24, Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+MacOS Monterey Safari 17.6
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The [Trade Polkadot shares] link is plain text and does not redirect to the required page in the ""Visit our other complete guides"" block on the ""What is bitcoin and how to trade it"" page when ASIC license is selected","1. Navigate to capital.com
+2. Select ASIC license
+3. Hover over [Markets] menu section
+4. Click on the [Cryptocurrencies] menu item
+5. Click on the [Learn more about cryptocurrency trading] link in the accordion item ""Cryptocurrency trading on Capital·com""
+6. Click on the [ether] link in the ""Why traders trade cryptocurrency CFDs"" block
+7. Click on the [bitcoin] link in the ""How does Ethereum work?"" block
+8. Scroll down to the ""Visit our other complete guides"" block
+9. Click on the [Trade Polkadot shares] link in the ""How to trade Polkadot"" tile",The page with the relevant information is opened,The link is plain text and does not redirect to the required page,link,ASIC,All,,,,,,
+5,Web 297,Retest,Major,"MacOS Ventura 13 Safari 18
+Win 11 Chrome 147
+Win 11 Chrome 148
+Linux Rosa R12, Chrome 157
+Win 10 Chrome 149
+Win 11 Chrome 149 
+MacBook Pro 14 Safari 26
+Ubuntu 24, Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+MacOS Monterey Safari 17.6
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The [link] link leads to the SCB license page in the ""COMPLAINTS HANDLING PROCEDURE"" document on the ""Complaints"" page when FCA license is selected",1. Navigate to capital.com
+2. Select FCA license
+3. Hove over [About] menu section
+4. Click on the [Complaints] menu item in the [Legal] menu title 
+5. Click on the [Complaints Procedure (CCUK)] link  
+6. Click on the [link] link
+,The corresponding page is opened on FCA license,"The ""Complaints"" page is opened on SCB license",Link,FCA,All,,,,,,
+6,Loc 388,Retest,Major,"Linux Rosa R12, Chrome 157
+Win 10 Chrome 149
+Win 11 Chrome 149
+MacBook Pro 14 Safari 26
+Ubuntu 24, Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+MacOS Monterey Safari 17.6
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The ""Projected US interest rates in 5 years: Third party round up"" article is opened on the CMA or SCB license and EN language after clicking the [прогнозом процентных ставок в США] (projected US interest rates) link in the ""Прогнозы процентных ставок ECB на ближайшие пять лет"" (""ECB interest-rate forecasts for the next five years"") block on the ""Прогнозы процентных ставок ECB: чего ждать в ближайшие пять лет"" (""ECB interest-rate forecasts – Projections for the next five years"") page when SCB license and RU language are selected. ","1. Navigate to capital.com
+2. Select SCB license
+3. Select RU language
+4. Hover over [Рынки] (Markets) menu section
+5. Click on the [Анализ рынка] (Markets analysis) menu item
+6. Click on the ''Прогнозы процентных ставок ECB: чего ждать в ближайшие пять лет"" (""ECB interest-rate forecasts – Projections for the next five years"") (5 June 2025) (page 7) news item https://capital.com/ru-int/analysis/projected-ecb-rate-rise-in-5-years
+7. Scroll down to the ""Прогнозы процентных ставок ECB на ближайшие пять лет"" (""ECB interest-rate forecasts for the next five years"") block
+8. Click on the [прогнозом процентных ставок в США] (projected US interest rates) link ",The current page is opened on SCB license and RU language,The current page is opened on CMA or SCB license and EN language
+
+https://capital.com/en-ae/analysis/projected-interest-rates-in-5-years,Link,SCB,All,,,,,,
+7,Loc 393,Retest,Major,"Win 11 Chrome 147
+Win 11 Chrome 148
+Linux Rosa R12, Chrome 157
+Win 10 Chrome 149
+Win 11 Chrome 149
+MacBook Pro 14 Safari 26
+Ubuntu 24, Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+MacOS Monterey Safari 17.6
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The [Forbes] link on the ""Prédiction du cours du TRUMP coin ($TRUMP) : objectif de cours par des tiers"" (""TRUMP coin ($TRUMP) price prediction: third-party price target"") page redirects to the same page when SCB or CySEC license and FR language are selected.","1. Navigate to capital.com
+2. Select SCB or CySEC license (eg. SCB/Hong Kong)
+3. Select FR language
+4. Hover over to the [Marchés] (Markets) menu section
+5. Click on the [Analyse du marché] (Market analysis) menu item
+6. Clik on the ""Prédiction du cours du TRUMP coin ($TRUMP) : objectif de cours par des tiers"" (""TRUMP coin ($TRUMP) price prediction: third-party price target"") news item (28 January 2025) (page 4)
+7. Scroll down to the ""Le TRUMP coin pourrait-il atteindre 100 $?"" (""Could TRUMP coin reach $100?"") text block
+8. Click on the [Forbes] link ","The [Forbes] link redirects to the ""Official Trump Coin: How Did We Get Here?"" article.
+
+https://www.forbes.com/sites/digital-assets/2025/01/18/official-trump-coin-how-did-we-get-here/
+","The [Forbes] link redirects back to the current page.
+
+<a digital-assets="""" href="""" https:="""" official-trump-coin-how-did-we-get-here="""" sites="""" www.forbes.com="""">Forbes</a>",Link,"SCB, CySEC",All,,,,,,
+8,Loc 399,Retest,Major,"Win 11 Chrome 147
+Win 11 Chrome 148
+Linux Rosa R12, Chrome 157
+Win 10 Chrome 149
+Win 11 Chrome 149
+MacBook Pro 14 Safari 26
+Ubuntu 24, Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The [την τιμή του νομίσματος TRUMP] (TRUMP coin’s price) link on the ""Πρόβλεψη τιμής νομίσματος TRUMP ($TRUMP): στόχος τιμής τρίτης πλευράς"" (""TRUMP coin ($TRUMP) price prediction: third-party price target"") page redirects to the current page when the CySEC license and EL language are selected.","1. Navigate to capital.com
+2. Select CySEC license (Greece)
+3. Select EL language
+4. Hover over to the [Αγορές] (Markets) menu section
+5. Click on the [Ανάλυση Αγοράς] (Market analysis) menu item
+6. Clik on the ""Πρόβλεψη τιμής νομίσματος TRUMP ($TRUMP): στόχος τιμής τρίτης πλευράς"" (""TRUMP coin ($TRUMP) price prediction: third-party price target"") news item (28 January 2025)
+7. Scroll down to the ""Μπορεί το νόμισμα TRUMP να φτάσει τα 100 δολάρια;"" (""Could TRUMP coin reach $100?"") text block
+8. Click on the [την τιμή του νομίσματος TRUMP] (TRUMP coin’s price) link ","The [την τιμή του νομίσματος TRUMP] (TRUMP coin’s price) link redirects to the ""Συναλλαγές TRUMP to US Dollar - TRUMP/USD CFD"" (""TRUMP coin ($TRUMP) price prediction: third-party price target"") page
+
+https://capital.com/el-gr/markets/cryptocurrencies/trump-to-us-dollar-graphema
+",The [την τιμή του νομίσματος TRUMP] (TRUMP coin’s price) link redirects back to the current page 
+,Link,CySEC,All,,,,,,
+9,Loc 400,Retest,Major,"Linux Rosa R12, Chrome 157
+Win 10 Chrome 149
+Win 11 Chrome 149
+MacBook Pro 14 Safari 26
+Ubuntu 24, Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The [swing traders] link on the ""Prédiction du cours du TRUMP coin ($TRUMP) : objectif de cours par des tiers"" (""TRUMP coin ($TRUMP) price prediction: third-party price target"") page redirects to the current page when CySEC license and FR language are selected","1. Navigate to capital.com
+2. Select CySEC license (eg. CySEC/France)
+3. Select FR language
+4. Hover over to the [Marchés] (Markets) menu section
+5. Click on the [Analyse du marché] (Market analysis) menu item
+6. Click on the ""Prédiction du cours du TRUMP coin ($TRUMP) : objectif de cours par des tiers"" (""TRUMP coin ($TRUMP) price prediction: third-party price target"") news item (28 January 2025) (page 5)
+7. Scroll down to the ""Stratégie de swing trading"" (""Swing trading strategy"") text block
+8. Click on the [swing traders] link ","The [swing trader] link redirects to the ""Official Trump Coin: How Did We Get Here?"" article.
+
+https://capital.com/fr-fr/learn/trading-strategies/swing-trading",The [swing traders] link redirects back to the current page.
+
+,Link,CySEC,All,,,,,,
+10,Loc 402,Retest,Major,"Linux Rosa R12, Chrome 157
+Win 10 Chrome 149
+Win 11 Chrome 149
+MacBook Pro 14 Safari 26
+Ubuntu 24, Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"Tthe [CoinCodex] link on the ""TRUMP coin ($TRUMP) árfolyam-előrejelzés: harmadik felek célárai"" (""TRUMP coin ($TRUMP) price prediction: third-party price target"") page redirects to the current page when CySEC license and HU language are selected","1. Navigate to capital.com
+2. Select CySEC license (eg. CySEC/Hungary)
+3. Select HU language
+4. Hover over to the [Piacok] (Markets) menu section
+5. Click on the [Piaci elemzés] (Market analysis) menu item
+6. Clik on the ""TRUMP coin ($TRUMP) árfolyam-előrejelzés: harmadik felek célárai"" (""TRUMP coin ($TRUMP) price prediction: third-party price target"") news item (28 January 2025)
+7. Scroll down to the ""TRUMP coin árfolyam előrejelzés 2025-re és hosszabb távra"" (""TRUMP coin price prediction for 2025 and beyond"") text block
+8. Click on the [CoinCodex] link ","The [CoinCodex] link redirects to the ""Official Trump (TRUMP) Price Prediction 2025, 2026-2030"" external page.
+
+https://coincodex.com/crypto/official-trump/price-prediction/",The [CoinCodex] link redirect back to the current page.
+,Link,CySEC,All,,,,,,
+11,Web 485,Retest,Major,"Linux Rosa R12, Chrome 157
+Win 10 Chrome 149
+Win 11 Chrome 149
+MacBook Pro 14 Safari 26
+Ubuntu 24, Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The [Coinpedia] link leads to the page with error message ""404 :( Oops! That page can’t be found"" in the ""توقعات سعر عملة ميلانيا المشفرة لعام 2025 وما بعده"" (MELANIA coin price prediction for 2025 and beyond) block on the ""توقع سعر عملة ميلانيا المشفرة ($MELANIA): تحليلات وآراء نخبة الخبراء"" (MELANIA coin ($MELANIA) price prediction: Third party price target) page when any language, except RO (and EN for SCB only), and any license, except FCA are selected","1. Navigate to capital.com
+2. Select any license, except FCA (eg. SCB)
+3. Select any language, except RO (and EN for SCB only) (eg. AR)
+4. Hover over the [الأسواق] (Markets) menu section
+5. Click on the [تحليل السوق] (Market analysis) menu item
+6. Scroll down to the ""أحدث الأخبار"" (Latest news) block or  ""Cryptocurrencies news"" block (for ASIC)
+7. Click on the link in the news item [توقع سعر عملة ميلانيا المشفرة ($MELANIA): تحليلات وآراء نخبة الخبراء] (MELANIA coin ($MELANIA) price prediction: Third party price target) (January 22, 2025)
+8. Scroll down to the ""توقعات سعر عملة ميلانيا المشفرة لعام 2025 وما بعده"" (MELANIA coin price prediction for 2025 and beyond) block
+OR
+Scroll down to the ""هل يُمكن أن تبلغ عملة ميلانيا 100 دولار؟"" (Could MELANIA coin reach $100?)
+9. Click on the [Coinpedia] link",The corresponding page is opened ,"The page with error message ""404 :( Oops! That page can’t be found"" is opened ",Link,"SCB, ASIC, CMA, CySEC ",All,,,,,,
+12,Web 488,Retest,Major,"Linux Rosa R12, Chrome 157
+Win 10 Chrome 149
+Win 11 Chrome 149
+MacBook Pro 14 Safari 26
+Ubuntu 24, Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The [risk-reward ratios] link leads to the ""What is the risk and reward ratio?"" page in ASIC license when FCA license is selected","1. Navigate to capital.com
+2. Select FCA license.
+3. Hover over the [Markets] menu section.
+4. Click on the [Market analysis] menu item.
+5. Click on the ""Shares news"" tab.
+6. Find the""Aston Martin forecast: Third-party price target""(10 April 2025, page 31) article and click on it.
+7. Scroll down to the ""Risks and rewards to shares trading"" block.
+8. Click on the [risk-reward ratios] link.","The ""What is the risk and reward ratio?"" page is opened in FCA license","The ""What is the risk and reward ratio?"" page is opened in ASIC license",Link,FCA,All,,,,,,
+13,Web 505,Retest,Major,"Linux Rosa R12, Chrome 157
+Win 10 Chrome 149
+Win 11 Chrome 149
+MacBook Pro 14 Safari 26
+Ubuntu 24, Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"A server error ""Cannot find the  server"" is displayed when the [Amazon], [Apple], [Alphabet] links are clicked on the ""Biggest markets in the world"" page when FCA license and EN language are selected","1. Navigate to capital.com
+2. Select FCA license.
+3. Select EN language 
+4. Hover over [Trading] menu 
+5. Click the [All resources] menu item in the [Learn] menu section
+6. Scroll down to the ""Starting from the beginning?"" block.
+7. Click the [Biggest markets in the world] link.
+8.  Scroll down to the ""The Nasdaq Stock Market (US)"" block.
+9. Click on the  [Amazon], [Apple], [Alphabet] links (e.g.  [Apple]) ","The ""Apple"" page is opened correctly without any server errors.
+
+href=""https://capital.com/en-gb/markets/shares/apple-share-price""","The ""Apple"" page is not opened; the server error “Cannot find the server'” is displayed.
+
+href=""https://en-gb/markets/shares/apple-share-price""",Link,FCA,All,,,,,,
+14,Loc 506,Retest,Major,"Linux Rosa R12, Chrome 157
+Win 10 Chrome 149
+Win 11 Chrome 149
+MacBook Pro 14 Safari 26
+Ubuntu 24, Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The [Ghid de bază pentru tranzacționare] (Trading essentials guide) link in the ""Bazele tranzacționării"" (Trading essentials) block leads to the  ""Dicționar financiar | Glosar de termeni de la A la Z""(Glossary) page when CYSEC license and RO language is selected.","1. Navigate to capital.com
+2. Select CYSEC license.(e.g. Romania)
+3. Select RO language.
+4. Hover over [Tranzacționare] [Trading] menu 
+5. Click the [Învățați] [All resources] menu item in the [Learn] menu section
+6. Scroll down to the ""Bazele tranzacționării"" (Trading essentials) tile
+7. Click on the [Ghid de bază pentru tranzacționare] (Trading essentials guide) link","The ""Bazele tranzacționării pentru începători""(Trading basics for beginners) page is opened","The ""Dicționar financiar | Glosar de termeni de la A la Z""(Glossary) page is opened.",Link,CYSEC,All,,,,,,
+15,Web 540,Retest,Major,"Linux Rosa R12, Chrome 157
+Win 10 Chrome 149
+Win 11 Chrome 149
+MacOS Ventura 13 Safari 18
+MacBook Pro 14 Safari 26
+Ubuntu 24, Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The empty page with response status code ""204 OK - No content"" is opened after clicking [BITA | The Index Technology Company] link in the ""Trade BITA Crypto 10 Index 10 - C10X CFD"" page when CySEC (SCB, CMA) license and EN (or DE, DE-AT, EL, FR, HU, IT, NL, PL), (only EN for SCB)  language are selected. ","1. Navigate to Capital.com
+2. Select the CySEC, SCB, or CMA license (eg, CySEC)
+3. Select the EN or DE, or DE-AT, or EL, or FR, or HU, or  IT, or NL, or PL language (eg, EN), (only EN language for SCB)
+4. Hover over [Markets] menu 
+5. Click the [Markets overview] menu item in the [Our markets] menu section
+6. Scroll down to the search field
+7. Enter in the search field ""C10X""
+8. Select search result: ""BITA Crypto 10 Index 10"" 
+9. Click on the [BITA | The Index Technology Company] link","The [BITA | The Index Technology Company] link leads to the ""B10"" page
+https://bitadata.com/index/B10
+","The [BITA | The Index Technology Company] link leads to an empty page
+https://web.bitadata.com/index/B10
+OR
+(Only EN for CMA) Error ""Safari Can’t Find the Server Safari can’t open the page “https://web.bitadata.com/index/B10” because Safari can’t find the server “web.bitadata.com”."" is displayed
+",Link,"CySEC, CMA, SCB",All,,,,,,
+16,Web 553,Retest,Major,"Linux Rosa R12, Chrome 157
+Win 10 Chrome 149
+Win 11 Chrome 149
+MacOS Ventura 13 Safari 18
+MacBook Pro 14 Safari 26
+Ubuntu 24, Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The [Dow Jones Index (US Wall Street 30)] link leads to the ""US 500"" page on the ""Bias in trading"" page in the ""What is survivorship bias?"" block when CMA license and EN language are selected","1. Navigate to capital.com
+2. Select CMA license.
+3. Select EN language.
+4. Hover over [Trading] menu 
+5. Click the [Trading psychology] menu item in the [Learn] menu section
+6. Scroll to the ""Trading psychology in action: biases..."" block
+7. Click on the [Go to biases in trading guide] link
+8. Click on the [What is survivorship bias?] anchor link
+9. Click on the [Dow Jones Index (US Wall Street 30)] link","The ""US Wall Street 30"" trading instrument page is opened.
+
+https://capital.com/en-ae/markets/indices/us-wall-street-30-index","The ""US 500"" trading instrument page is opened.
+
+https://capital.com/en-ae/markets/indices/sp-500-index",Link,CMA,All,,,,,,
+17,Web 557,Retest,Major,"Linux Rosa R12, Chrome 157
+Win 10 Chrome 149
+Win 11 Chrome 149
+MacOS Ventura 13 Safari 18
+MacBook Pro 14 Safari 26
+Ubuntu 24, Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The [Germany 40] link leads to the page of European Central Bank on the ""A complete guide to trading the Germany 40 index"" page when FCA license and EN language are selected.","1. Navigate to capital.com
+2. Select FCA license
+3. Select EN language
+4. Hover over the [Markets] menu section
+5. Click on the [Indices] menu item.
+6. Scroll down to the ""Our indicies and indices futures markets"" block
+7. Click on the [DE40] link
+8. Scroll down to the end of the ""Trade Germany 40 - DE40 CFD"" block
+9. Click on the [guide to trading the Germany 40] link.
+10. Click on the [What factors might affect the performance of the Germany 40?] anchor link
+11. Click on the [Germany 40] link","The ""Germany 40"" trading instrument page is opened.
+
+<a href=""https://capital.com/en-gb/markets/indices/germany-40-index"">Germany 40</a>","The ""European Central Bank"" page is opened.
+
+<a href=""https://www.ecb.europa.eu/home/html/index.en.html"" target=""_blank"" rel=""noopener noreferrer nofollow"">European Central Bank (ECB</a>",Link,FCA,All,,,,,,
+18,Web 558,Retest,Major,"MacOS Ventura 13 Safari 18 
+Win 11 Chrome 148
+MacOS Tahoe 26.5 Safari 26.5
+Win 10 Chrome 149
+Win 11 Chrome 149
+MacOS Ventura 13 Safari 18
+MacBook Pro 14 Safari 26
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 155
+Win 11 Chrome 158
+Linux Ubuntu 24, Chrome 148
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The [fee] link leads to the FCA license page in the ""GSK shares trading strategies to consider"" block on the ""GlaxoSmithKline stock forecast 2025-2050"" page when EN language and any license (except FCA) are selected","1. Navigate to capital.com
+2. Select any license, except FCA (eg. CMA)
+3. Select EN language
+4. Hover over the [Markets] menu section
+5. Click on the [Market analysis] menu item
+6. Scroll down to the ""Shares news"" block
+7. Click on the link in the [GlaxoSmithKline stock forecast 2025-2050: Third-party GSK price target] news item (28 August 2025, page 29)
+8. Scroll down to the ""GSK shares trading strategies to consider"" block
+9. Click on the [fee] link","The ""Charges and fees"" page is opened for the selected license ","The ""Charges and fees"" page is opened for the FCA license",Link,"CMA, ASIC, SCB, CySEC",All,,,,,,
+19,Web 569,Retest,Major,"Linux Rosa R12, Chrome 157
+Win 10 Chrome 148
+Ubuntu 24, Chrome 148
+MacOS Ventura 13 Safari 18 
+Win 11 Chrome 148
+MacBook Pro 14 Safari 26
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The [Terms and Policies] link leads to the trading platform from the ""Cookie Policy"" pdf file when FCA license and EN language are selected.",1. Navigate to capital.com
+2. Select FCA license
+3. Select EN language
+4. Scroll down to the footer
+5. Click the [Cookie settings] link
+6. Click the [Cookie Policy] link 
+7. Scroll down to the end
+8. Click the [Terms and Policies] link,"
+The ""Terms and Policies"" page on the FCA license is opened.","
+The ""Terms and policies"" page on the SCB license is opened",Link,FCA,All,,,,,,
+20,Web 582,Retest,Major,"Win 10 Chrome 148
+Linux Rosa R12, Chrome 157
+Win 11 Chrome 148
+MacOS Ventura 13 Safari 18 
+Ubuntu 24, Chrome 148
+MacBook Pro 14 Safari 26
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The [Create and verify your Capital.com account.] link is missing in block ""MT4, connected in three steps"" on the ""MT4"" page when SCB and any language are selected.","1. Navigate to capital.com 
+2. Select SCB license 
+3. Select any language, e.g. EN 
+4. Hover over the [Trading] menu section
+5. Click on the [MT4] menu item in the [Platforms] menu title
+6. Scroll page down to the ""MT4, connected in three steps"" block
+7. Pay attention to the ""Step 1"" tile
+
+",The  [Create and verify your Capital.com account] link is present.,The  [Create and verify your Capital.com account] link is missing.,Link,ALL,All,,,,,,
+21,Web 584,Retest,Major,"Linux Rosa R12, Chrome 157
+MacOS Ventura 13 Safari 18 
+Ubuntu 24, Chrome 148
+Win 11 Chrome 148
+Win 11 Chrome 149
+Win 10 Chrome 149
+Macbook Pro 14 Safari 26
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,The [Search] button is missing in the header to the right of the [Open account] button when SCB license and EN language are selected,1. Navigate to capital.com
+2. Select SCB license 
+3. Select EN language for SCB
+4. Pay attention to the right of the [Open account] button ,The [Search] button is displayed.,The [Search] button is missing.,Link,SCB,All,,,,,,
+22,Loc 598,Retest,Major,"Linux Rosa R12, Chrome 157
+Win 11 Chrome 149
+MacOS Ventura 13 Safari 18 
+Win 11 Chrome 148
+Win 10 Chrome 149
+Macbook Pro 14 Safari 26
+Ubuntu 24 Chrome 148
+macOS Monterey 12.7.6  Safari 17.6
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The [標普500] (S&P 500) link leads to the page with error ""Unable to access the site (DNS_PROBE_FINISHED_NXDOMAIN)"" in the text under the main banner on the ""美國對中關稅生效後，如何交易那斯達克100指數"" (Trading the Nasdaq 100 as Tariffs Take Effect) page when ZH-Traditional Chinese language and SCB license are selected","1. Navigate to capital.com
+2. Select SCB license (eg. Albania)
+3. Select ZH-Traditional Chinese language
+4. Hover over the [市場] (Markets) menu section
+5. Click on the [市場分析] (Market analysis) menu item
+6. Scroll down to the ""最新消息"" (Latest News) block
+7. Click on the link in the [美國對中關稅生效後，如何交易那斯達克100指數] (Trading the Nasdaq 100 as Tariffs Take Effect) news item (7 August 2025)
+8. Scroll down to the text below the main banner
+9. Click on the [標普500] (S&P 500) link","The corresponding page for the ""US 500"" trading instrument is opened  ","The page with error ""Unable to access the site (DNS_PROBE_FINISHED_NXDOMAIN)"" is opened
+OR
+The page with error ""Can’t Find the Server"" is opened (for Safari)",Link,SCB
+,All,,,,,,
+23,Web 604,Retest,Major,"Linux Rosa R12, Chrome 157
+Win 11 Chrome 148
+Win 10 Chrome 149
+Macbook Pro 14 Safari 26
+Win 11 Chrome 149
+Ubuntu 24 Chrome 148
+macOS Monterey 12.7.6  Safari 17.6
+Ubuntu 24, Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The link [https://www.capital.com/regulations] leads to ""https://capital.com/en-int/terms-and-policies"" page on SCB license when CYSEC license and any language are selected",1. Navigate to capital.com
+2. Select CySEC license (e.g. Greece)
+3. Select any languages (e.g. EN)
+4. Scroll page down to the footer
+5. Click the link [Terms and Policies]
+6. Click the link [Regulatory publications]
+7. Click the link [Pillar 3 Disclosure - Standalone (2022)] 
+8. Scroll down to page 4
+9. Click the link [https://www.capital.com/regulations],"The ""https://www.capital.com/regulations"" page is opened on CYSEC license","The ""https://capital.com/en-int/terms-and-policies""  page is opened on SCB license",Link,CYSEC,All,,,,,,
+24,Web 606,Retest,Major,"Linux Rosa R12, Chrome 157
+Win 10 Chrome 148
+MacOS Ventura 13 Safari 18 
+Win 11 Chrome 148
+Win 10 Chrome 149
+Macbook Pro 14 Safari 26
+Win 11 Chrome 149
+Ubuntu 24 Chrome 148
+macOS Monterey 12.7.6  Safari 17.6
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The [EUR/TRY] link is redirected to ""Turkish Lira / Japanese Yen"" trading instrument page on the ""What is forex trading"" page when SCB license and any language (excpet DE, FR) are selected","1. Navigate to capital.com
+2. Select SCB license (e.g. SCB)
+3. Select any language (exception DE, FR) language, e.g. EN
+4. Hover over the [Trading] menu section
+5. Click on the [All resourse] menu item
+6. Scroll down to the ""Trading for beginners"" block
+7. Click on the [Market guides] link on the ""Market guides"" tile
+8. Scroll down to the ""Start your trading journey"" block
+9. Click the [Forex trading guide] link
+10. Click the [What are the types of currency pairs in forex trading?] anchor link
+11. Click the [EUR/TRY] link","The ""Euro / Turkish Lira"" page is opened
+
+https://capital.com/en-int/markets/forex/euro-turkish-lira-rate-1","The ""Turkish Lira / Japanese Yen"" page is opened",Link,SCB
+,All,,,,,,
+25,Loc 608,Retest,Major,"Linux Rosa R12, Chrome 157
+MacOS Ventura 13 Safari 18 
+Win 11 Chrome 148
+Win 10 Chrome 149
+Macbook Pro 14 Safari 26
+Win 11 Chrome 149
+Ubuntu 24 Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"Web page with URLs of the FCA license are opened after clicking [come funzionano le dimensioni dei lotti nel forex] (how forex lot sizes work) link in the ""Implementazione di una strategia di trading"" (Applying your trading strategy) block on the ""Nozioni essenziali sul trading per principianti"" (Trading basics for beginners) page when CySEC license and IT language is selected",1. Navigate to capital.com
+2. Select CySEC license
+3. Select IT language
+4. Hover over [Trading] menu section
+5. Click the [Impara] (All resources) menu item
+6. Scroll down to the [Sei alle prime armi?] (Starting from the beginning?) tile
+7. Click the [guida ai fondamentali del trading] (Trading essentials guide) link
+8. Click [Implementazione di una strategia di trading] (Applying your trading strategy) anchor link in the [Contenuti] (Contents) block
+9. Click [come funzionano le dimensioni dei lotti nel forex] (how forex lot sizes work) link,The page is opened on CySEC license,The page is opened on FCA license
+
+https://capital.com/en-gb/learn/essentials/forex-lot-sizes,Link,CySEC,All,,,,,,
+26,Loc 609,Retest,Major,"Linux Rosa R12, Chrome 157
+Win 10 Chrome 148
+MacOS Ventura 13 Safari 18 
+Ubuntu 24, Chrome 148
+Win 11 Chrome 148
+Win 11 Chrome 149
+Win 10 Chrome 149
+Macbook Pro 14 Safari 26
+Ubuntu 24 Chrome 148
+macOS Monterey 12.7.6  Safari 17.6
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 10 Chrome 154
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The [Crypto Week] link leads to the CySEC license page in the ""Pepe Prognose 2025 – Wie könnte es mit PEPE weitergehen?"" (Pepe Prediction 2025 – What could happen next with PEPE?) block on the ""Pepe Prognose (PEPE): Alles, was Sie wissen müssen – Risiken und Ausblick"" (Pepe Forecast (PEPE): Everything you need to know – Risks and Outlook) page when DE language and SCB license are selected       ","1. Navigate to capital.com
+2. Select SCB license (eg. Albania)
+3. Select DE language
+4. Hover over the [Märkte] (Markets) menu section
+5. Click on the [Marktanalyse] (Market analysis) menu item
+6. Scroll down to the ""Neueste Nachrichten"" (Latest news) block
+7. Click on the link in the [Pepe Prognose (PEPE): Alles, was Sie wissen müssen ...] (Pepe Forecast (PEPE): Everything you need...) news item (18 August 2025, page 16)
+8. Scroll down to the ""Pepe Prognose 2025 – Wie könnte es mit PEPE weitergehen?"" (Pepe Prediction 2025 – What could happen next with PEPE?) block
+9. Click on the [Crypto Week] link",The corresponding page for the SCB license is opened  ,The corresponding page for the CySEC license is opened  ,Link,SCB,All,,,,,,
+27,Web 610,Retest,Major,"Linux Rosa R12, Chrome 157
+Win 11 Chrome 148
+Win 10 Chrome 149
+Macbook Pro 14 Safari 26
+Win 11 Chrome 149
+Ubuntu 24 Chrome 148
+macOS Monterey 12.7.6  Safari 17.6
+MacOS Ventura 13 Safari 18
+Win 10 Chrome 150
+Win 11 Chrome 150
+Win 11 Chrome 151
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 11 Chrome 155
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"The [SNX], [MIR], [forex] and [AAVE] links lead to the ASIC license pages on the ""What is DeFi? A trader’s guide"" page when CySEC license and EN language is selected.","1. Navigate to capital.com
+2. Select CySEC
+3. Select EN language
+4. Click the search icon in the header
+5. Enter the ""DeFi"" text into the search input field 
+6. Click on the [What is DeFi? A trader's guide] link
+7. Click on the [What are the different types of DeFi?] or [DeFi vs bitcoin (BTC): what are the differences?] anchor link, (e.g. [What are the different types of DeFi?])
+8. Click on the [SNX], [MIR] and [forex] links in the ""What are the different types of DeFi? block"" or on the [AAVE] link in the ""DeFi vs bitcoin (BTC): what are the differences?"" block, (e.g. [SNX], [MIR] and [forex] links )",The corresponding page for the selected license is opened,The corresponding page for the ASIC license is opened,Link,CySEC,All,,,,,,
+28,Web 637,Retest,Major,"Linux Rosa R12, Chrome 157
+Win 10 Chrome 148
+MacOS Ventura 13 Safari 18
+Win 11 Chrome 148
+Win 11 Chrome 149
+Win 10 Chrome 149
+Macbook Pro 14 Safari 26
+Ubuntu 24 Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+MacOS Tahoe Safari 26.5
+MacOs Monterey Safary 17.6
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 11 Chrome 155
+Win 11 Chrome 156
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"Some links lead to pages that don't exist or throw the 410 error on the ""Spell Token price prediction: Will the DeFi token rebound?"" page when SCB license and EN language are selected.","1. Navigate to capital.com
+2. Select SCB license
+3. Select EN language
+4. Hover over the [Markets] menu section
+5. Click on the [Market analysis] menu item
+6. Click on the ""Crypto news"" tab
+7. Find the ""Spell Token price prediction: Will the DeFi token rebound?"" news item (21 October 2022) (e.g. via paginator and/or by tweaking URL page=18)
+8. Click on the [What is Spell Token?] anchor link
+9. Click on any of the [Yearn Finance], [alleged former convict], [blog post] or [merger between Wonderland and Abracadabra]  links (e.g.  [Yearn Finance])",The links lead to the correponding external pages,The links lead to pages that don't exist or throw the 410 error,Link,SCB,All,,,,,,
+29,Web 655,Retest,Major,"Linux Rosa R12, Chrome 157
+Win 10 Chrome 148
+MacOS Ventura 13 Safari 18
+Win 11 Chrome 148
+Win 10 Chrome 149
+Macbook Pro 14 Safari 26
+Win 11 Chrome 149
+Ubuntu 24 Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+MacOS Monterey Safary 17.6
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 11 Chrome 152
+MacOS Tahoe Safari 26.6.2
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 11 Chrome 155
+Win 11 Chrome 156
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"Links are redirected to SCB license on the ""Australia 200"" (AU200 CFD) page when CySEC license and EN language are selected.","1. Navigate to capital.com
+2. Select CySEC license
+3. Select EN language
+4. Hover over the [Markets] menu section
+5. Click on the [Markets overview] menu item
+6. Scroll down to the ""All available markets"" widget
+7. Search for the ""AU200"" trading tool and click it
+8. Scroll down to ""Trade Australia 200 - AU200 CFD"" block
+9. Click on any of the [Commonwealth Bank of Australia], [BHP], [CSL Limited], or [demo account] links (e.g. the [Commonwealth Bank of Australia] link)",The corresponding pages are opened in CYSEC,The corresponding pages are opened in SCB,Link,CySEC,All,,,,,,
+30,Web 661,Retest,Major,"Win 10 Chrome 148
+Linux Rosa R12, Chrome 157
+MacOS Ventura 13 Safari 18
+Win 11 Chrome 148
+Win 10 Chrome 149
+Macbook Pro 14 Safari 26
+Win 11 Chrome 149
+Ubuntu 24 Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+MacOS Monterey Safary 17.6
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+MacOS Tahoe Safari 26.6
+Win 10 Chrome 152
+Win 11 Chrome 153
+Win 11 Chrome 155
+Win 11 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+Win 11 Chrome 158
+Win 10 Chrome 158
+MacOS Golden Gate Safari 27.2",functional,"""Terms and Policies"" page is opened in SCB licencse when CMA  or FCA licence and EN or AR languages are selected","1. Navigate to capital.com
+2. Select CMA or FCA licence (e.g. CMA)
+3. Select EN or AR language (e.g. EN)
+4. Hover over the [About] menu section
+5. Click on the [Partnerships] menu item
+6. Scroll down to the ""Affiliate Programme"" block
+7. Click on the [Learn more] button
+8. Scroll down to the ""Legal documents"" block
+9. Click on the [Affiliate Agreement] link
+10. Scroll downt to page 5
+11. Click on the [Affiliate Guidelines] link","""Terms and Policies"" page is opened in CMA licence","""Terms and Policies"" page is opened in SCB licence",Link,"CMA, FCA",All,,,,,,
+31,Loc 664,Retest,Major,"Win 10 Chrome 148
+Linux Rosa R12, Chrome 157
+MacOS Ventura 13 Safari 18
+Win 11 Chrome 148
+Win 10 Chrome 149
+Macbook Pro 14 Safari 26
+Win 11 Chrome 149
+Ubuntu 24 Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+MacOS Monterey Safary 17.6
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 10 Chrome 152
+Win 11 Chrome 153
+MacOS Tahoe Safari 26.6.2
+Win 11 Chrome 155
+Win 11 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+MacOS Golden Gate Safari 27.2
+Win 10 Chrome 158",functional,"The links are absent in the ""تبدأ الطريق من أوله؟""(Starting from the beginning?) tile and ""ترغب في تحسين استراتيجياتك؟""(Looking to sharpen your trading strategies?) tile on the ""تعلّم التداول""(Learn) page when CMA license and AR language are selected.","1. Navigate to capital.com
+2. Select the CMA license
+3. Select AR language
+4. Hover over the  menu section  [التداول] (Trading)
+5. Click on the [تعلّم التداول] (All resourses) menu item
+5. Scroll down to the  ""تبدأ الطريق من أوله؟"" (Starting from the beginning?) title and ""ترغب في تحسين استراتيجياتك؟"" (Looking to sharpen your trading strategies?) title
+6. Pay attention to any of the texts: """"دليلنا الشامل لأساسيات التداول""""(trading essentials guide), """" التداول في أبرز الأسواق العالمية""""(the biggest markets in the world), """"التحليل الفني""""(technical analysis), """"التصرّف تحت الضغوط""""(trading psychology), """"بخطتك لإدارة المخاطر""""(risk-management plan), e.g. """"دليلنا الشامل لأساسيات التداول""""(trading essentials guide)""","The links are present, e.g. the phrase "" دليلنا الشامل لأساسيات التداول "" (trading essentials guide) is a clickable link","The links are absent, e.g. the phrase "" دليلنا الشامل لأساسيات التداول "" (trading essentials guide) is a plain text ",Link,CMA,All,,,,,,
+32,Loc 664,Retest,Major,"Win 10 Chrome 148
+Linux Rosa R12, Chrome 157
+MacOS Ventura 13 Safari 18
+Win 11 Chrome 148
+Win 10 Chrome 149
+Macbook Pro 14 Safari 26
+Win 11 Chrome 149
+Ubuntu 24 Chrome 148
+Win 10 Chrome 150
+Win 11 Chrome 150
+MacOS Monterey Safary 17.6
+MacOS Tahoe Safari 26.5
+Win 10 Chrome 151
+Win 10 Chrome 152
+Win 11 Chrome 153
+MacOS Tahoe Safari 26.6.2
+Win 11 Chrome 155
+Win 11 Chrome 156
+MacOS Tahoe Safari 27
+Win 11 Chrome 157
+MacOS Tahoe Safari 26.5.2
+MacOS Golden Gate Safari 27.2
+Win 11 Chrome 159",functional,"The links are absent in the ""تبدأ الطريق من أوله؟""(Starting from the beginning?) tile and ""ترغب في تحسين استراتيجياتك؟""(Looking to sharpen your trading strategies?) tile on the ""تعلّم التداول""(Learn) page when CMA license and AR language are selected.","1. Navigate to capital.com
+2. Select the CMA license
+3. Select AR language
+4. Hover over the  menu section  [التداول] (Trading)
+5. Click on the [تعلّم التداول] (All resourses) menu item
+5. Scroll down to the  ""تبدأ الطريق من أوله؟"" (Starting from the beginning?) title and ""ترغب في تحسين استراتيجياتك؟"" (Looking to sharpen your trading strategies?) title
+6. Pay attention to any of the texts: """"دليلنا الشامل لأساسيات التداول""""(trading essentials guide), """" التداول في أبرز الأسواق العالمية""""(the biggest markets in the world), """"التحليل الفني""""(technical analysis), """"التصرّف تحت الضغوط""""(trading psychology), """"بخطتك لإدارة المخاطر""""(risk-management plan), e.g. """"دليلنا الشامل لأساسيات التداول""""(trading essentials guide)""","The links are present, e.g. the phrase "" دليلنا الشامل لأساسيات التداول "" (trading essentials guide) is a clickable link","The links are absent, e.g. the phrase "" دليلنا الشامل لأساسيات التداول "" (trading essentials guide) is a plain text ",Link,CMA,All,,,,,,
+Mobile,,,,,,,,,,,,,,,,,,
+1,Mob 44,Retest,Major,"Realme 9 pro Android 14, Chrome 145
+OPPO Reno4 Lite Android 12 Chrome 149
+iPhone 13 Pro, iOS 26
+iPhone 11 Pro, iOS 26
+iPhone 15, iOS 26.5
+Realme 6s, Android 11, Chrome 157
+iPhone 13 Pro Max, iOS 26.3, Safari
+OPPO Reno4 Lite Android 12 Chrome 150
+OPPO Reno4 Lite Android 12 Chrome 151
+Samsung Galaxy A32 Android 13
+OPPO Reno14 F Android 16 Chrome 151
+Xiaomi Redmi Note 10 Pro, Android 14 Chrome 158
+OnePlus Open, Android 16, Chrome 151
+OPPO Reno14F Android 16 Chrome 152
+iPhone 15, iOS 26.6.2
+OPPO Reno14F Android 16 Chrome 155
+OPPO Reno14F Android 16 Chrome 156
+iPhone 14 Pro iOS 26.5                                                    
+iPhone 13 iOS 26.5.2
+iPhone 17 iOS 27.0.1 
+iPhone 16 promax iOS 26
+OPPO Reno14F Android 16 Chrome 157
+iPhone 17 pro, iOS 26.7.1
+iPhone 17, iOS 27.2.1
+OPPO Reno14F Android 17 Chrome 158
+OnePlus Open, Android 17, Chrome 158",functional,"The text is displayed partially and does not expand, so [PDS] and [Target Market Definition] links aren`t available in the “Risk warnings” block in the Header in landCMApe mode of the device when the ASIC license is selected",Precodition:
+1. Landscape device mode
+2. Maximum screen resolution is 767 pixels.
+
+Steps:
+1. Navigate to Capital.com 
+2. Select ASIC license 
+3. Pay attention to the “Risk warnings” block in the Header,"The text is displayed in full or is expandable, and the [PDS] and [Target Market Target Market Determination] links are available","The text is displayed partially and does not expand, so [PDS] and [Target Market Definition] links aren`t available",Link,ASIC,All,,,,,,

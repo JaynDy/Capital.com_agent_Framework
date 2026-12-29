@@ -1,0 +1,60 @@
+{
+  "checkedOn": "2026-12-28",
+  "discovered": true,
+  "note": "The language list and locales come from the user (2026-12-28). They were NOT checked on the site. Locale = <code>-<prefix> (e.g. en-gb, ru-int, ar-ae). SCB zh-hans / zh-hant have no prefix. CySEC locales are used as written. The framework works only by locale (user decision 2026-12-29): every run opens /<locale> directly, no country selection.",
+  "licenses": {
+    "FCA": {
+      "prefix": "gb",
+      "languages": {
+        "EN": { "locale": "en-gb" }
+      }
+    },
+    "CySEC": {
+      "prefix": null,
+      "languages": {
+        "DE-AT": { "locale": "de-at" },
+        "EL": { "locale": "el-gr" },
+        "FR": { "locale": "fr-fr" },
+        "DE": { "locale": "de-de" },
+        "IT": { "locale": "it-it" },
+        "NL": { "locale": "nl-nl" },
+        "PL": { "locale": "pl-pl" },
+        "RO": { "locale": "ro-ro" },
+        "HU": { "locale": "hu-hu" },
+        "EN": { "locale": "en-eu" }
+      }
+    },
+    "SCB": {
+      "prefix": "int",
+      "languages": {
+        "EN": { "locale": "en-int" },
+        "AR": { "locale": "ar-int" },
+        "DE": { "locale": "de-int" },
+        "ES": { "locale": "es-int" },
+        "FR": { "locale": "fr-int" },
+        "MN": { "locale": "mn-int" },
+        "RU": { "locale": "ru-int" },
+        "VI": { "locale": "vi-int" },
+        "ZH-HANS": { "locale": "zh-hans" },
+        "ZH-HANT": { "locale": "zh-hant" }
+      }
+    },
+    "ASIC": {
+      "prefix": "au",
+      "languages": {
+        "EN": { "locale": "en-au" }
+      }
+    },
+    "CMA": {
+      "prefix": "ae",
+      "languages": {
+        "EN": { "locale": "en-ae" },
+        "AR": { "locale": "ar-ae" }
+      }
+    }
+  },
+  "unverifiedHintsFromBugReports": {
+    "note": "NOT USED BY THE CODE. Locale prefixes seen in the bug reports.",
+    "locales": ["en-gb", "en-int", "ru-int", "en-ae", "en-au", "el-gr", "fr-fr"]
+  }
+}
